@@ -2,25 +2,21 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Japan (JP) — 21 configs — 2026-11-28 09:56 UTC
+# @xray_ehi_hub — Japan (JP) — 17 configs — 2026-11-28 18:10 UTC
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.204:443#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20b3cb3
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@149.22.87.204:443#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20f0dce
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.241:443#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20e0b1a
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%209616a
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%2064d0d
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1M2RlYTUwNjNkZmY0NWU0OTYxZmI5Y2JhNWQzZjgzYQ==@jp-telegram-khp25-viber-09773510813.premiumx.giize.com:1080#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%206c87f
-vless://8840fac2-5361-4cb6-b887-cd1b95092394@50.7.159.242:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&allowInsecure=0&sni=jp.reddotcorp.org#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20ba4ae
-vless://8840fac2-5361-4cb6-b887-cd1b95092394@50.7.159.242:443?encryption=none&fp=chrome&security=tls&sni=jp.reddotcorp.org&type=tcp#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20321f9
-vless://8840fac2-5361-4cb6-b887-cd1b95092394@50.7.159.242:443?sni=jp.reddotcorp.org&fp=firefox&security=tls#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%2041be4
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.198.176:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%200afbe
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%206b581
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20dcb32
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.189:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%2038027
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%205da40
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%204f657
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.18.202:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20e1378
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%207d9c2
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.240:443#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%2043252
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%206e242
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.102:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20cccbe
-vmess://eyJ2IjpudWxsLCJwcyI6IkpQIPCfh6/wn4e1IHwgQHhyYXlfZWhpX2h1YiB8IDVjODEwIiwiYWRkIjoiMTY4LjEzOC40My43NSIsInBvcnQiOjgwLCJpZCI6IjExYzM2MjdmLTMxZTgtNDY5NS1kZmJkLTM0MDc2ZTJmMWY1ZCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjpudWxsLCJob3N0Ijoibm9uZSIsImFscG4iOm51bGwsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJ0bHMiOiJub25lIiwic25pIjpudWxsLCJmcCI6bnVsbCwibmFtZSI6IkpQIPCfh6/wn4e1IHwgQFJheWRpa2FseCB8IDc1QzdFRCJ9
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.248:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20a407f
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20a7fe6
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%200ee18
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.158:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20b0bc4
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.2.13:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20238d6
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.19:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20dcb32
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20c5688
+ss://aes-256-gcm:123456@8.216.18.170:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%204556b
+vless://7318caa1-93d1-4a9d-c481-504599902700@155.248.175.201:23169?sni=djj.zjlo.top&flow=xtls-rprx-vision&fp=chrome&security=tls#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20cca34
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@43.170.8.95:443?fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20970f9
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20e9ee4
+vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwb3J0IjoiODAiLCJwcyI6IkpQIPCfh6/wn4e1IHwgQHhyYXlfZWhpX2h1YiB8IGIzOGViIiwic25pIjoiMTY4LjEzOC40My43NSIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@152.69.200.216:443?fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%2012e21
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@xray_ehi_hub%20%7C%20d6fc3

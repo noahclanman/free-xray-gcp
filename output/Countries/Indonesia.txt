@@ -1,0 +1,6 @@
+#profile-title: Indonesia (ID)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Indonesia (ID) — 1 configs — 2026-11-28 18:10 UTC
+vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@id1vpn.jagoanip.my.id:443?path=/vless&security=tls&encryption=none&insecure=0&host=id1vpn.jagoanip.my.id&type=ws&allowInsecure=0&sni=id1vpn.jagoanip.my.id#ID%20%F0%9F%87%AE%F0%9F%87%A9%20%7C%20@xray_ehi_hub%20%7C%20450d0
