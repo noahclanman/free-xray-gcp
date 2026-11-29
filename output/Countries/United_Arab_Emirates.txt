@@ -1,0 +1,6 @@
+#profile-title: United Arab Emirates (AE)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — United Arab Emirates (AE) — 1 configs — 2026-11-29 04:08 UTC
+vless://50414e45-4c5f-5a45-5553-5a447647929f@77.232.140.7:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&host=bbz1x6eau6gs.88bahpu62r.workers.dev&sni=bbz1x6eau6gs.88bahpu62r.workers.dev&fp=chrome&encryption=none#AE%20%F0%9F%87%A6%F0%9F%87%AA%20%7C%20@xray_ehi_hub%20%7C%20bf34d
