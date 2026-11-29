@@ -2,5 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Luxembourg (LU) — 1 configs — 2026-11-29 13:06 UTC
-vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@85.234.84.227:443?&security=reality&flow=xtls-rprx-vision&pbk=Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc&sid=c28fef206ef396db&fp=firefox&sni=wargaming.net&type=tcp&headerType=none&host=wargaming.net&path=%2F#LU%20%F0%9F%87%B1%F0%9F%87%BA%20%7C%20@xray_ehi_hub%20%7C%204f680
+# @xray_ehi_hub — Luxembourg (LU) — 1 configs — 2026-11-29 21:20 UTC
+vless://110d9853-0dea-46ba-b907-f9c243279d17@subgift2.gcorecdn.com:443?security=tls&type=ws&path=%2Ft.me-SubGift&host=subgift2.gcorecdn.com&sni=subgift2.gcorecdn.com&fp=chrome&flow=xtls-rprx-vision&encryption=mlkem768x25519plus.native.0rtt.qPh_KWjm9t90dKrWCj9WMQkZFpVdL7vGFcetJZwNAg4#LU%20%F0%9F%87%B1%F0%9F%87%BA%20%7C%20@xray_ehi_hub%20%7C%20e5bc0
