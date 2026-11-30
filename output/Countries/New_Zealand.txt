@@ -2,6 +2,10 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — New Zealand (NZ) — 2 configs — 2026-11-30 03:05 UTC
+# @xray_ehi_hub — New Zealand (NZ) — 6 configs — 2026-11-30 13:00 UTC
+vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?host=freeceshi6.frii.site&path=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&security=tls&sni=freeceshi6.frii.site&type=ws#NZ%20%F0%9F%87%B3%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%20f2242
+vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http/1.1&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#NZ%20%F0%9F%87%B3%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%204a7e2
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?type=ws&path=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&encryption=none&alpn=http%2F1.1&insecure=0&sni=freeceshi6.frii.site&security=tls&allowInsecure=0&host=freeceshi6.frii.site#NZ%20%F0%9F%87%B3%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%20d58d0
+vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?allowInsecure=0&alpn=http%2F1.1&security=tls&insecure=0&host=freeceshi6.frii.site&type=ws&encryption=none&path=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&sni=freeceshi6.frii.site#NZ%20%F0%9F%87%B3%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%2086bae
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#NZ%20%F0%9F%87%B3%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%20edef3
+vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@202.37.33.80:443?path=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&security=tls&alpn=http/1.1&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#NZ%20%F0%9F%87%B3%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%2068210
