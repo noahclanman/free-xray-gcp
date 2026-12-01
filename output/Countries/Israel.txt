@@ -1,0 +1,6 @@
+#profile-title: Israel (IL)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Israel (IL) — 1 configs — 2026-12-01 03:39 UTC
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@79.182.70.187:443?fp=firefox&pbk=2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo&security=reality&serviceName=76abc13840ec&sid=2fb4dfb30416d611&sni=f5c43cg.nl2.h1clayd.click&type=grpc#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@xray_ehi_hub%20%7C%2006e43
