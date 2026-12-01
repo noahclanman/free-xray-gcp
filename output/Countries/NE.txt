@@ -2,5 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — NE (NE) — 1 configs — 2026-12-01 03:39 UTC
+# @xray_ehi_hub — NE (NE) — 2 configs — 2026-12-01 21:58 UTC
+vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.196.148.76:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=8a2e72t.nl20.h1clayd.shop&fp=chrome&pbk=VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA&sid=8d0d0679f42ffd98&type=tcp&headerType=none&host=8a2e72t.nl20.h1clayd.shop#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@xray_ehi_hub%20%7C%201a9c4
 vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@196.196.148.211:443?security=reality&encryption=none&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=6583f4t.ge2.h1clayd.shop&sid=83c407fc48bbc706#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@xray_ehi_hub%20%7C%20b111b
