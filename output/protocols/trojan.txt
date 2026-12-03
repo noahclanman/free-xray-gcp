@@ -2,9 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — TROJAN — 5 configs — 2026-12-02 17:27 UTC
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?alpn=h2&security=tls&sni=a7x2a06a22.boredgamings.xyz&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@xray_ehi_hub%20%7C%20d0544
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@xray_ehi_hub%20%7C%20fc6c0
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@104.21.44.113:443?security=tls&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&type=ws&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&path=%2F&alpn=http%2F1.1#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@xray_ehi_hub%20%7C%20ddf80
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?path=/&security=tls&alpn=http/1.1&insecure=0&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@xray_ehi_hub%20%7C%204c5d3
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?type=ws&security=tls&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http%2F1.1&fp=ios#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@xray_ehi_hub%20%7C%20f602d
+# @xray_ehi_hub — TROJAN — 1 configs — 2026-12-03 19:15 UTC
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&sni=a7x2a06a22.boredgamings.xyz&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@xray_ehi_hub%20%7C%207b4e2
