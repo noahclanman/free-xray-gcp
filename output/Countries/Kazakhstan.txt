@@ -2,9 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Kazakhstan (KZ) — 5 configs — 2026-12-04 10:09 UTC
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=%2Fvless%2F&security=tls&encryption=none&insecure=0&host=3h-kazakhstan1.09vpn.com&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#KZ%20%F0%9F%87%B0%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%201b173
+# @xray_ehi_hub — Kazakhstan (KZ) — 2 configs — 2026-12-04 18:52 UTC
 vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#KZ%20%F0%9F%87%B0%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%20768db
-vmess://eyJhZGQiOiIzaC1rYXpha2hzdGFuMS4wOXZwbi5jb20iLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiNTY3ZjRiZTUtMTJhYi00MmUxLWI4ZDktZGI2ZmQxZmRkMzFjIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLyIsInBvcnQiOjgwLCJwcyI6IktaIPCfh7Dwn4e/IHwgQHhyYXlfZWhpX2h1YiB8IDlmZDJiIiwic2N5IjoiYXV0byIsInNuaSI6IndybWVsbXd4bGYuZ2t0ZXZscnF6bndwcW96eS5mYWJwZnM2Zmdpem1ub2poY3ZxeHdsLmt5dHJjZnpxbGE4N2d2Z3ZzNmM3a2pucnVidWguY2MiLCJ0ZXN0X25hbWUiOiI5MCIsInRscyI6Im5vbmUiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJuYW1lIjoiS1og8J+HsPCfh78gfCBAUmF5ZGlrYWx4IHwgQzM2NTI4In0=
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#KZ%20%F0%9F%87%B0%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%20f0891
 vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&host=3h-kazakhstan1.09vpn.com&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#KZ%20%F0%9F%87%B0%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%20b9cb3

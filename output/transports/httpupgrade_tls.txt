@@ -1,6 +1,0 @@
-#profile-title: HTTPUPGRADE TLS
-#profile-update-interval: 1
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — HTTPUPGRADE TLS — 1 configs — 2026-12-04 10:09 UTC
-vless://bf9cb7b9-48d8-480a-b391-17b324565b53@api.yppp.net:443?path=/up&security=tls&encryption=mlkem768x25519plus.native.0rtt.4GYLpIgQ6A1StZ3QQGHGTbzd_tFXO-XWovQyK37BgB4&insecure=0&host=d1h.ircloud.space&fp=chrome&type=httpupgrade&allowInsecure=0&sni=api.yppp.net#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20@xray_ehi_hub%20%7C%2072c71
