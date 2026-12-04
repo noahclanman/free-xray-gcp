@@ -2,7 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — India (IN) — 3 configs — 2026-12-03 19:15 UTC
-ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#IN%20%F0%9F%87%AE%F0%9F%87%B3%20%7C%20@xray_ehi_hub%20%7C%2032bb7
-vmess://eyJ2IjpudWxsLCJwcyI6IklOIPCfh67wn4ezIHwgQHhyYXlfZWhpX2h1YiB8IDkxZWQ3IiwiYWRkIjoiMTUyLjY3LjguMjA1IiwicG9ydCI6ODAsImlkIjoiOWRiNGM3MDgtYWVmOC00MzU5LTgyMWItMzhlNDc5OTBiZTBkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOm51bGwsImhvc3QiOiJpbi0xNTIuNjcuOC4yMDUtMDIwNCIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoibm9uZSIsInNuaSI6bnVsbCwiZnAiOm51bGwsIm5hbWUiOiJJTiDwn4eu8J+HsyB8IEBSYXlkaWthbHggfCA0OEI1NTUifQ==
-vmess://eyJhZGQiOiIxNTIuNjcuOC4yMDUiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjlkYjRjNzA4LWFlZjgtNDM1OS04MjFiLTM4ZTQ3OTkwYmUwZCIsIm5ldCI6IndzIiwicGF0aCI6IiIsInBvcnQiOiI4MCIsInBzIjoiSU4g8J+HrvCfh7MgfCBAeHJheV9laGlfaHViIHwgZjI4MmUiLCJzbmkiOiJpbi0xNTIuNjcuOC4yMDUtMDIwNCIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+# @xray_ehi_hub — India (IN) — 2 configs — 2026-12-04 10:09 UTC
+vless://4735a740-a86d-428d-aeee-95e2e14c238d@wallweb1.shipzo.tech:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb1.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb1.shipzo.tech#IN%20%F0%9F%87%AE%F0%9F%87%B3%20%7C%20@xray_ehi_hub%20%7C%20f5f43
+vmess://eyJ2IjpudWxsLCJwcyI6IklOIPCfh67wn4ezIHwgQHhyYXlfZWhpX2h1YiB8IDE4ZGQwIiwiYWRkIjoiMTUyLjY3LjguMjA1IiwicG9ydCI6ODAsImlkIjoiOWRiNGM3MDgtYWVmOC00MzU5LTgyMWItMzhlNDc5OTBiZTBkIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOm51bGwsImhvc3QiOiJpbi0xNTIuNjcuOC4yMDUtMDIwMCIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoibm9uZSIsInNuaSI6bnVsbCwiZnAiOm51bGwsIm5hbWUiOiJJTiDwn4eu8J+HsyB8IEBSYXlkaWthbHggfCA1QjJCQjYifQ==

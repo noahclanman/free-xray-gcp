@@ -2,5 +2,11 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — AFRICA — 1 configs — 2026-12-03 19:15 UTC
+# @xray_ehi_hub — AFRICA — 7 configs — 2026-12-04 10:09 UTC
 ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@38.54.59.102:443#EG%20%F0%9F%87%AA%F0%9F%87%AC%20%7C%20@xray_ehi_hub%20%7C%2088ff6
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#ZA%20%F0%9F%87%BF%F0%9F%87%A6%20%7C%20@xray_ehi_hub%20%7C%20df0dc
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@e89a95t.es4.nodegate.club:443?security=reality&encryption=none&pbk=iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM&headerType=none&fp=chrome&spx=/&type=tcp&sni=e89a95t.es4.nodegate.club&sid=8723d5f85a95359d#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@xray_ehi_hub%20%7C%2076e1b
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@ea22e7t.es4.nodegate.club:443?security=reality&encryption=none&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&headerType=none&fp=chrome&spx=/&type=tcp&sni=ea22e7t.es4.nodegate.club&sid=efe2b02155fac1e4#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@xray_ehi_hub%20%7C%204738d
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@e89a95t.es4.nodegate.club:443?security=reality&encryption=none&pbk=iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM&headerType=none&fp=firefox&spx=%2F&type=tcp&sni=e89a95t.es4.nodegate.club&sid=8723d5f85a95359d#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@xray_ehi_hub%20%7C%20e4b64
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@1cdc5at.es4.nodegate.club:443?security=reality&encryption=none&pbk=R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=1cdc5at.es4.nodegate.club&sid=d0507e0658fdb450#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@xray_ehi_hub%20%7C%202adb2
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&headerType=none#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@xray_ehi_hub%20%7C%20cffc0
