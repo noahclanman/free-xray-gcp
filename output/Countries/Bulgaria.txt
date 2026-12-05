@@ -1,8 +1,0 @@
-#profile-title: Bulgaria (BG)
-#profile-update-interval: 1
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Bulgaria (BG) — 3 configs — 2026-12-05 01:43 UTC
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?flow=xtls-rprx-vision&security=reality&encryption=none&sni=betmenvpn.store&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&sid=c8ac2d3510a3907b&type=tcp&path=/#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@xray_ehi_hub%20%7C%20dbed9
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?encryption=none&flow=xtls-rprx-vision&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&security=reality&sid=c8ac2d3510a3907b&sni=betmenvpn.store&type=tcp#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@xray_ehi_hub%20%7C%209b11d
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?security=reality&encryption=none&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=betmenvpn.store&sid=c8ac2d3510a3907b#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@xray_ehi_hub%20%7C%207db6d

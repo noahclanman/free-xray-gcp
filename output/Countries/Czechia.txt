@@ -2,7 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Czechia (CZ) — 3 configs — 2026-12-05 01:43 UTC
+# @xray_ehi_hub — Czechia (CZ) — 2 configs — 2026-12-05 09:55 UTC
 vless://953e3703-4ddc-49a7-a087-c96049d22340@5.39.202.66:443?security=reality&encryption=none&pbk=MJTR5hWXg_OJ472i09Dk8MLct_MbQfPqYwtP2k4viEA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.net&sid=3b7d0a91ce46f28a#CZ%20%F0%9F%87%A8%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%202b18e
-vless://d6eb8a46-e6a4-4891-b22e-dfaa609c6afd@153.76.190.31:2083?encryption=none&security=tls&sni=speedtestmark.com&fp=ios&type=ws&host=speedtestmark.com&path=%2Fvless-ws#CZ%20%F0%9F%87%A8%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%20e1776
-vless://2da4d8ab-7070-40d2-b8e4-a3e967537b8c@103.118.211.224:8443?security=reality&encryption=none&pbk=j0aOXsDbBatQhT5rXmlRj0UeW3V1a7ryVn9QivZSwXg&headerType=&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=c01c651e840afe9e#CZ%20%F0%9F%87%A8%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%2092f3b
+vless://2da4d8ab-7070-40d2-b8e4-a3e967537b8c@103.118.211.224:8443?security=reality&encryption=none&pbk=j0aOXsDbBatQhT5rXmlRj0UeW3V1a7ryVn9QivZSwXg&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=c01c651e840afe9e#CZ%20%F0%9F%87%A8%F0%9F%87%BF%20%7C%20@xray_ehi_hub%20%7C%2013c6b
