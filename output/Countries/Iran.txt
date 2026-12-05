@@ -1,0 +1,7 @@
+#profile-title: Iran (IR)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Iran (IR) — 2 configs — 2026-12-05 01:43 UTC
+vmess://eyJ2IjoiMiIsInBzIjoiSVIg8J+HrvCfh7cgfCBAeHJheV9laGlfaHViIHwgMjNjMzMiLCJhZGQiOiJmdy5hbWF6aW5nd29ybGQuY2ZkIiwicG9ydCI6IjIwODciLCJ0eXBlIjoibm9uZSIsImlkIjoiN2YzODI5YWUtMDFjMy00N2Y2LWE5OGItMjdlODkyNjY5MTY3IiwiYWlkIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwiaG9zdCI6ImZ3LmFtYXppbmd3b3JsZC5jZmQiLCJ0bHMiOiIifQ==
+vless://8e898e7b-158d-4505-a490-8e7ee8a81767@www.iran-technology.com:443?path=/ZxCvBnM!2345qWeRtYui1EN&security=tls&encryption=none&insecure=0&host=www.iran-technology.com&fp=chrome&type=ws&allowInsecure=0&sni=www.iran-technology.com#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@xray_ehi_hub%20%7C%205f152

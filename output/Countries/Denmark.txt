@@ -1,0 +1,6 @@
+#profile-title: Denmark (DK)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Denmark (DK) — 1 configs — 2026-12-05 01:43 UTC
+vless://6b9e1acd-643a-446a-be0b-a59f85d8e9dc@dan.appict.vip:3443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dan.appict.vip&pbk=4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg&sid=419f18419de495ed&fp=firefox#DK%20%F0%9F%87%A9%F0%9F%87%B0%20%7C%20@xray_ehi_hub%20%7C%2088bbc
