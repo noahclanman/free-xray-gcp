@@ -2,8 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Australia (AU) — 4 configs — 2026-12-06 08:42 UTC
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?&security=reality&flow=xtls-rprx-vision&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&sid=f29a40c384d08fe7&fp=firefox&sni=805c0et.il1.safetunn.shop&type=tcp&headerType=none&host=805c0et.il1.safetunn.shop&path=%2F#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@xray_ehi_hub%20%7C%20e742d
-vless://3c778768-d511-4221-8be3-3eba45640e9e@51.161.204.242:443?encryption=none&flow=xtls-rprx-vision&pbk=l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24&security=reality&sid=d432fe14bbdc17f6&sni=www.cloudflare.com&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@xray_ehi_hub%20%7C%206e47b
-vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=firefox&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@xray_ehi_hub%20%7C%20da56a
-vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=safari&path=%2F&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@xray_ehi_hub%20%7C%202acc7
+# @xray_ehi_hub — Australia (AU) — 3 configs — 2026-12-06 15:50 UTC
+vless://3c778768-d511-4221-8be3-3eba45640e9e@51.161.204.242:443?encryption=none&flow=xtls-rprx-vision&pbk=l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24&security=reality&sid=d432fe14bbdc17f6&sni=www.cloudflare.com&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%206e47b
+vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=firefox&path=%2F&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20fb014
+vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=safari&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20f0472
