@@ -1,6 +1,0 @@
-#profile-title: Armenia (AM)
-#profile-update-interval: 1
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Armenia (AM) — 1 configs — 2026-12-06 00:55 UTC
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@88.218.92.205:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#AM%20%F0%9F%87%A6%F0%9F%87%B2%20%7C%20@xray_ehi_hub%20%7C%20ba57f

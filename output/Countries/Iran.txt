@@ -2,7 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Iran (IR) — 3 configs — 2026-12-06 00:55 UTC
-vmess://eyJhZGQiOiJzMTIuZWNvdGVsbmV0d29yay5jb20iLCJpZCI6IjFiNGVlYTA0LWIyY2QtNDRjMi1iMjc0LWZmZjYwYjc0YTZkNyIsIm5ldCI6InRjcCIsInBvcnQiOjQ0NTgwLCJwcyI6IklSIPCfh67wn4e3IHwgQHhyYXlfZWhpX2h1YiB8IDY0NjdmIiwic2N5IjoiYXV0byIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-vmess://eyJhZGQiOiJmYXJzaC5iYXJmb2Jhcm9vbi5pciIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI5MzE2NzU1Ni1iZDg4LTQ1NzEtOTBjMy03MWUzMWQ3YTNiYzkiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEwNDQzIiwicHMiOiJJUiDwn4eu8J+HtyB8IEB4cmF5X2VoaV9odWIgfCBhMjNiOSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4TXJxNldVYnFGVzBjWXB4clg0dlNYSFNtVjZQdXJSVg==@mojigr.fusetea.ir:1202#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@xray_ehi_hub%20%7C%202cc5c
+# @xray_ehi_hub — Iran (IR) — 2 configs — 2026-12-06 08:42 UTC
+vless://3fca127d-f515-4afe-8742-32478fc784e4@212.16.92.154:443?security=reality&type=tcp&sni=crops-video.download&fp=firefox&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@xray_ehi_hub%20%7C%2024be7
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@netherlandemg.zeromusix.top:6464#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@xray_ehi_hub%20%7C%20a4d8b
