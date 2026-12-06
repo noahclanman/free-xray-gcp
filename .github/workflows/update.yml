@@ -44,7 +44,7 @@ jobs:
           MAX_OUTPUT: "1000"
           REPO: ${{ github.repository }}
           BRAND: "@xray_ehi_hub"
-          CHANNEL: "@xray_ehi_hub"
+          CHANNEL: "@v2ray_xray_configs"
           XRAY_BIN: ${{ runner.temp }}/xray/xray
           TEST_WORKERS: "16"
           MAX_TEST_MINUTES: "15"
