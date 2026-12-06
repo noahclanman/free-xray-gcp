@@ -2,7 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — AFRICA — 3 configs — 2026-12-06 17:38 UTC
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.149.13:25661/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=drive-spain.peregrine-sub.net&security=reality&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d#NG%20%F0%9F%87%B3%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%2092234
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&encryption=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&headerType=&type=tcp&sni=6d0d3ct.se5.h1clayd.shop&sid=5d790b096b251cd7#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20052ae
+# @xray_ehi_hub — AFRICA — 1 configs — 2026-12-06 23:43 UTC
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#ZA%20%F0%9F%87%BF%F0%9F%87%A6%20%7C%20@v2ray_xray_configs%20%7C%20df0dc

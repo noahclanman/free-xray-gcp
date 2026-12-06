@@ -2,10 +2,8 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Turkey (TR) — 6 configs — 2026-12-06 17:38 UTC
-vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%207661e
-vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20578ec
-vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@3e043ex.de40.hopnode.icu:443?mode=auto&path=%2F9af41b71538f&security=reality&encryption=none&pbk=AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk&fp=firefox&spx=%2F&type=xhttp&sni=3e043ex.de40.hopnode.icu&sid=8c69d2534718cd95#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2079052
+# @xray_ehi_hub — Turkey (TR) — 4 configs — 2026-12-06 23:43 UTC
+vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?encryption=none&flow=xtls-rprx-vision&security=reality&sni=tajomk.co.uk&fp=chrome&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&sid=8f1672adae6b9a11&type=tcp&headerType=none#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20408d1
+vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@5da0f2t.de40.hopnode.icu:443?security=reality&encryption=none&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&headerType=&fp=firefox&spx=%2F&type=tcp&sni=5da0f2t.de40.hopnode.icu&sid=940b4190cc186320#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2007134
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@5da0f2t.de40.hopnode.icu:443?security=reality&encryption=none&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&headerType=&fp=chrome&spx=/&type=tcp&sni=5da0f2t.de40.hopnode.icu&sid=940b4190cc186320#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%207cad7
-vless://411ea31f-a1ba-4a70-9cfc-c59b00a6932d@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%207f445
-vless://c297349a-02e0-435e-99e9-d6364cba6afd@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20d3179
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKVTJxMTZWYnplUHNkYXNaRWJQWFdU@194.87.41.228:443#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%205571e

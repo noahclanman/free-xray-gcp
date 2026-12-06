@@ -2,6 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Lithuania (LT) — 2 configs — 2026-12-06 17:38 UTC
-vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lt.glassgrove.cloud&security=reality&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&sid=a1ab5a56bcca15#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%206068b
+# @xray_ehi_hub — Lithuania (LT) — 3 configs — 2026-12-06 23:43 UTC
+vless://ded9326b-d356-4828-8471-a19b57758e9a@217.69.167.78:43000?encryption=none&flow=xtls-rprx-vision&security=reality&sni=217.69.167.78&fp=chrome&pbk=87AQj9f58xKXJTt-lNngPAPqrOeZRm6LsYJRC-00MjQ&sid=b9036f40&type=tcp&headerType=none#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20aa0ea
+vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@lt.glassgrove.cloud:443?security=reality&encryption=none&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=lt.glassgrove.cloud&sid=a1ab5a56bcca15#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%207aade
 vless://3f726ef3-1385-4715-9ca8-f3513c687240@89.40.1.66:443?fp=firefox&pbk=k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo&security=reality&serviceName=c93d46252fef&sid=5a315c38f545398e&sni=4f008dg.pl9.nodegate.club&type=grpc#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%208e8f2

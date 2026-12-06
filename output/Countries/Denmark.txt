@@ -2,5 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Denmark (DK) — 1 configs — 2026-12-06 17:38 UTC
-vless://6b9e1acd-643a-446a-be0b-a59f85d8e9dc@144.31.242.217:3443?security=reality&encryption=none&pbk=4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=dan.appict.vip&sid=419f18419de495ed#DK%20%F0%9F%87%A9%F0%9F%87%B0%20%7C%20@v2ray_xray_configs%20%7C%20ef861
+# @xray_ehi_hub — Denmark (DK) — 2 configs — 2026-12-06 23:43 UTC
+vless://6b9e1acd-643a-446a-be0b-a59f85d8e9dc@144.31.242.217:3443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg&security=reality&sid=419f18419de495ed&sni=dan.appict.vip&type=tcp#DK%20%F0%9F%87%A9%F0%9F%87%B0%20%7C%20@v2ray_xray_configs%20%7C%20a4b3b
+vless://6b9e1acd-643a-446a-be0b-a59f85d8e9dc@144.31.242.217:3443?encryption=none&flow=xtls-rprx-vision&pbk=4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg&security=reality&sid=419f18419de495ed&sni=dan.appict.vip&type=tcp#DK%20%F0%9F%87%A9%F0%9F%87%B0%20%7C%20@v2ray_xray_configs%20%7C%2057736
