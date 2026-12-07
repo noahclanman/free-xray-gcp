@@ -2,13 +2,16 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — TROJAN — 9 configs — 2026-12-06 23:43 UTC
-trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?sni=v.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=chrome#SE%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20de9a6
-trojan://5GLNLmNZFM@159.194.246.98:2053?allowInsecure=1&sni=159.194.246.98#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%200ae45
-trojan://5GLNLmNZFM@159.194.246.98:2095?allowInsecure=1&sni=159.194.246.98&alpn=h2#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20b6052
-trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&sni=159.194.246.98#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2000994
+# @xray_ehi_hub — TROJAN — 12 configs — 2026-12-07 04:43 UTC
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?path=/&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ganniniang-hahaha.pages.dev#CR%20%F0%9F%87%A8%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%203fbae
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?host=ganniniang-hahaha.pages.dev&path=/&sni=ganniniang-hahaha.pages.dev&type=ws#CR%20%F0%9F%87%A8%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%203fe57
+trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?alpn=http/1.1&fp=firefox&security=tls&sni=fr.pipewer.com&type=tcp#FR%20%F0%9F%87%AB%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20fa651
+trojan://dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w@31.77.138.33:443?mode=gun&security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%203e38a
+trojan://dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w@31.77.138.33:443?mode=gun&security=tls&alpn=h2&insecure=0&fp=chrome&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%2051ee7
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2048102
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20d018e
+trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?security=tls&sni=v.bitfabric.cam&alpn=h2,http/1.1&type=tcp&headerType=none#SE%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2068d2d
+trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&alpn=h2&insecure=0&headerType=none&fp=ios&type=tcp&allowInsecure=0&sni=159.194.246.98#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2019e59
 trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&alpn=h2&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=159.194.246.98#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2078e0b
-trojan://5GLNLmNZFM@159.194.246.98:2083?sni=159.194.246.98&peer=159.194.246.98&security=tls#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2037f76
-trojan://5GLNLmNZFM@159.194.246.98:2053?allowInsecure=1&sni=159.194.246.98&alpn=h2#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20dcfea
-trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&sni=159.194.246.98#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2071fdc
-trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?encryption=none&fp=firefox&headerType=none&host=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&security=tls&sni=divzqy20ehetp.cloudfront.net&type=ws#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20de5cb
+trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?sni=v.bitfabric.cam&type=tcp&alpn=h2,http/1.1&fp=chrome#SE%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%202b73a
+trojan://5GLNLmNZFM@159.194.246.98:2097?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20cc0ba
