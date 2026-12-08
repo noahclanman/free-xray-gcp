@@ -1,0 +1,7 @@
+#profile-title: Belgium (BE)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Belgium (BE) — 2 configs — 2026-12-08 16:25 UTC
+vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&fp=&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&security=reality&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop&type=tcp#BE%20%F0%9F%87%A7%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20a0665
+vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?type=raw&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=chrome&spx=/&encryption=none#BE%20%F0%9F%87%A7%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2066201
