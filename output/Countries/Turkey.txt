@@ -2,7 +2,8 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Turkey (TR) — 3 configs — 2026-12-07 16:16 UTC
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@206.1.101.220:25037?security=reality&encryption=none&pbk=m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=portal-usa.peregrine-sub.net&sid=c25cd373738c2b47#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20b300c
-vless://b5fa8497-0473-44e0-b85c-30e3151ba72a@trtn.fusetea.ir:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20a42fb
-vless://169f777d-1918-4104-ab8c-7ab9a868515d@trtn.fusetea.ir:4545?mode=auto&path=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20e7d0f
+# @xray_ehi_hub — Turkey (TR) — 4 configs — 2026-12-08 05:07 UTC
+vless://732065d9-b731-4199-95ce-232baf296246@trtn.fusetea.ir:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20e207a
+vless://cc7d7117-bfcc-447a-a985-90549ba4ddb6@trtn.fusetea.ir:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%204a920
+vless://e82fb509-5254-438d-a724-cbc2c8e79adc@Merhaba-up.myservicehptt11.ir:30248?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.avYr-IyNoAv4n151dPgdy8wYn_It-zW6MJSSYEFSr3E&pbk=W0tyRjzc5rVny0q1Aj7ds0qNMWJxx0EO1V6sR400hFE&fp=chrome&type=xhttp&sni=www.linkedin.com&sid=dc7951877b18e4f8#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2069b0c
+vless://525d0004-f81a-49bb-bfab-4fe8e1a8b1ae@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%202bd84
