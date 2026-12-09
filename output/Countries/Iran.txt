@@ -2,7 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Iran (IR) — 3 configs — 2026-12-08 16:25 UTC
-vless://cfcdda94-92be-4366-a42a-864cb7cd40bb@ml1.qazrel.ir:2083?security=reality&encryption=mlkem768x25519plus.native.0rtt.kv7AcRgPNeZwX1BjWRHuDepoERVu6l95xEuVK4wPNQs&pbk=9opA4KwCnwrkHx6GZayvLtm6LtMuLwY_B-NvsMU0cxY&host=ml1.abrsabz.ir&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=speed.cloudflare.com&sid=c43fdefc0bba1997#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2019742
-vless://506a74ab-f9d0-411a-a788-1d8769dfe1fd@ml1.qazrel.ir:2083?security=reality&encryption=mlkem768x25519plus.native.0rtt.kv7AcRgPNeZwX1BjWRHuDepoERVu6l95xEuVK4wPNQs&pbk=9opA4KwCnwrkHx6GZayvLtm6LtMuLwY_B-NvsMU0cxY&host=ml1.abrsabz.ir&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=speed.cloudflare.com&sid=c43fdefc0bba1997#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20f6934
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@netherlandemg.zeromusix.top:6464#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20a4d8b
+# @xray_ehi_hub — Iran (IR) — 1 configs — 2026-12-09 02:12 UTC
+vless://29582d2f-e2f9-4a05-8c86-f7cce056731e@3ebbb811f0551914.web.vipercloud.ir:38780?security=reality&encryption=mlkem768x25519plus.native.0rtt.g4zPsP8_Ju17nfVQ9cRaBqzWPbv0Ve4ELGpzE9yf8CA&pbk=ReHMqevx3CbPPwUzjbt4VXRBZTRMH5udoYOF4KrrrmY&headerType=none&fp=chrome&type=tcp&sni=www.yfuhvgh.ir&sid=be523f5f33575cef#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20b5d2a

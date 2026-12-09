@@ -2,6 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Latvia (LV) — 2 configs — 2026-12-08 16:25 UTC
-vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?encryption=none&flow=xtls-rprx-vision&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#LV%20%F0%9F%87%B1%F0%9F%87%BB%20%7C%20@v2ray_xray_configs%20%7C%20e4491
-vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@150.241.75.79:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#LV%20%F0%9F%87%B1%F0%9F%87%BB%20%7C%20@v2ray_xray_configs%20%7C%200592d
+# @xray_ehi_hub — Latvia (LV) — 1 configs — 2026-12-09 02:12 UTC
+vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@91.108.189.10:443?type=grpc&security=reality&fp=chrome&pbk=Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M&sid=cf24c8ef2fb0a005&sni=91-108-189-10.sslip.io&mode=gun&serviceName=grpc#LV%20%F0%9F%87%B1%F0%9F%87%BB%20%7C%20@v2ray_xray_configs%20%7C%20fda43

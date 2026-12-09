@@ -2,5 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Unknown (ZZ) — 1 configs — 2026-12-08 16:25 UTC
+# @xray_ehi_hub — Unknown (ZZ) — 2 configs — 2026-12-09 02:12 UTC
+vmess://eyJ2IjoiMiIsInBzIjoiWlogfCBAdjJyYXlfeHJheV9jb25maWdzIHwgYWNkMDYiLCJhZGQiOiIwOjA6MDowOjA6ZmZmZjo4ZDBiOjk1NjEiLCJwb3J0Ijo2NjYsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiIiLCJpZCI6InJvb3RmYWNlIiwic2tpcC1jZXJ0LXZlcmlmeSI6ZmFsc2UsInBhdGgiOiIvdGdAcm9vdGZhY2UifQ==
 vmess://eyJhZGQiOiIwOjA6MDowOjA6ZmZmZjo4ZDBiOjk1NjEiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6InJvb3RmYWNlIiwibmFtZSI6IkhLIPCfh63wn4ewIHwgQFJheWRpa2FseCB8IDg1QTZCRSIsIm5ldCI6IndzIiwicGF0aCI6Ii90Z0Byb290ZmFjZSIsInBvcnQiOjY2NiwicHMiOiJaWiB8IEB2MnJheV94cmF5X2NvbmZpZ3MgfCA2OGZjNiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9

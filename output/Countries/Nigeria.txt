@@ -1,0 +1,6 @@
+#profile-title: Nigeria (NG)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Nigeria (NG) — 1 configs — 2026-12-09 02:12 UTC
+vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.149.4:443?fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&security=reality&serviceName=fbff9296e4c2&sid=5bdc33e6167b1475&sni=ec5a2bg.es2.hopnode.icu&type=grpc#NG%20%F0%9F%87%B3%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%206043b
