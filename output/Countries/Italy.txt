@@ -2,11 +2,22 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Italy (IT) — 7 configs — 2026-12-09 02:12 UTC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%204f0e5
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20fc94d
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%209d690
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20159a8
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=img.recipedaily.site#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%207013f
+# @xray_ehi_hub — Italy (IT) — 18 configs — 2026-12-09 14:43 UTC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%207dd3d
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMjAyLjUwLjI1My4yNzoxOTk5OQ==#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20a8d5c
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%206bd81
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%2043f5b
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%209c9d6
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20a14f2
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%204a273
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%200699f
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-it0888.shopingggg.ir:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20928ee
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=img.recipedaily.site#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20847b4
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?encryption=none&type=tcp&security=tls&headerType=none&sni=img.recipedaily.site&alpn=http%2F1.1&fp=firefox&insecure=1&allowInsecure=1&flow=xtls-rprx-vision#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20ef00e
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=img.recipedaily.site&type=tcp#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20fe648
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?security=tls&alpn=http/1.1&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=img.recipedaily.site#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%204f8cf
+vless://06184d34-c8c0-403b-9df7-f5cbd865650f@57.131.38.163:2053?security=reality&encryption=none&pbk=r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=26add55edd7d1e11#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%202ca27
 vless://dc2259c4-388e-4285-ba18-df619b6672b6@82.118.16.187:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=cd6065902eea7a02&pbk=R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20be791
-vless://29f178f7-f96f-46ba-8fc0-bbcd690ba788@82.118.16.189:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=1e9a49dd374c1191&pbk=zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4&encryption=none#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20c5047
+vless://29f178f7-f96f-46ba-8fc0-bbcd690ba788@82.118.16.189:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=1e9a49dd374c1191&pbk=zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4&encryption=none#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%2051c01
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=img.recipedaily.site#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%207013f
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#IT%20%F0%9F%87%AE%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20159a8

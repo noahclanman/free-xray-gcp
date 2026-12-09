@@ -2,8 +2,9 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Croatia (HR) — 4 configs — 2026-12-09 02:12 UTC
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2080a8c
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%202f6b5
+# @xray_ehi_hub — Croatia (HR) — 5 configs — 2026-12-09 14:43 UTC
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?sni=shop-2pbd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2047f41
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20e76d5
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20df171
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20f10df
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2096c24

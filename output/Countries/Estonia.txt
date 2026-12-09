@@ -2,5 +2,8 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Estonia (EE) — 1 configs — 2026-12-09 02:12 UTC
-vless://6b15d456-3843-411d-9812-da7a57df4e0a@212.2.36.103:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&sid=a712c20c9ae9fc24&sni=e9cc2et.se-p1.hopnode.icu#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%205d486
+# @xray_ehi_hub — Estonia (EE) — 4 configs — 2026-12-09 14:43 UTC
+vless://3ba290ff-83c2-47f4-8332-6de45626598b@unlodduva.mvp-rk.site:443?alpn=http%2F1.1&flow=xtls-rprx-vision&security=tls&sni=unlodduva.mvp-rk.site&type=tcp#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2072879
+vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20f56fe
+vless://6b15d456-3843-411d-9812-da7a57df4e0a@212.2.36.103:443?&security=reality&flow=xtls-rprx-vision&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&sid=a712c20c9ae9fc24&fp=firefox&sni=e9cc2et.se-p1.hopnode.icu&type=tcp&headerType=none&host=e9cc2et.se-p1.hopnode.icu&path=%2F#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20510d5
+vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20e2070
