@@ -2,6 +2,12 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Croatia (HR) — 2 configs — 2026-12-10 05:24 UTC
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2071062
+# @xray_ehi_hub — Croatia (HR) — 8 configs — 2026-12-10 21:25 UTC
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?alpn=h2&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20b9af9
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2080a8c
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=chrome#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2010b2d
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?sni=shop-2pbd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2019a73
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20266c6
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%202f6b5
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?alpn=h2&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2095b3e
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2070db2

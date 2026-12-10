@@ -2,5 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Belarus (BY) — 1 configs — 2026-12-10 05:24 UTC
+# @xray_ehi_hub — Belarus (BY) — 1 configs — 2026-12-10 21:25 UTC
 vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?flow=xtls-rprx-vision&security=reality&sni=fi1.s812331.shop&fp=chrome&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sid=e5853a24e1dcb789&encryption=none&type=tcp#BY%20%F0%9F%87%A7%F0%9F%87%BE%20%7C%20@v2ray_xray_configs%20%7C%20e8cee

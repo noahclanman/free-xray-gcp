@@ -2,6 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — GCP verified configs — 2 configs — 2026-12-10 05:24 UTC
-vless://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:4443?encryption=none&fp=&mode=stream-one&path=/api/v2/sync&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=status.kwaratskhelia.top&type=xhttp#GCP%20NL%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20a3a12
+# @xray_ehi_hub — GCP verified configs — 3 configs — 2026-12-10 21:25 UTC
+vless://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:4443?mode=stream-one&path=%2Fapi%2Fv2%2Fsync&security=reality&encryption=none&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&type=xhttp&sni=status.kwaratskhelia.top#GCP%20NL%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%2009797
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:4443?encryption=none&fp=&mode=stream-one&path=%2Fapi%2Fv2%2Fsync&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=status.kwaratskhelia.top&type=xhttp#GCP%20NL%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20481d4
+vless://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:4443?encryption=none&fp=&mode=stream-one&path=/api/v2/sync&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=status.kwaratskhelia.top&type=xhttp#GCP%20NL%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20a3a12

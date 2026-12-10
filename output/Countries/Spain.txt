@@ -2,5 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Spain (ES) — 1 configs — 2026-12-10 05:24 UTC
-vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.216.168.239:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=storage.yandexcloud.net&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#ES%20%F0%9F%87%AA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%204833f
+# @xray_ehi_hub — Spain (ES) — 3 configs — 2026-12-10 21:25 UTC
+vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?fp=random&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&security=reality&sid=385366c80310403d&sni=www.apple.com&type=tcp#ES%20%F0%9F%87%AA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20e3e33
+vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?fp=chrome&path=%2F&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&security=reality&sid=385366c80310403d&sni=www.apple.com&type=tcp#ES%20%F0%9F%87%AA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%203ce2b
+vless://43948542-5c01-4fc3-bf42-e339e9ca3fbe@2.27.27.33:443?mode=auto&security=reality&encryption=none&pbk=B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E&type=xhttp&sni=pimg.mycdn.me#ES%20%F0%9F%87%AA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2061d18
