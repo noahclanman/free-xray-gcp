@@ -1,6 +1,0 @@
-#profile-title: Cyprus (CY)
-#profile-update-interval: 1
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Cyprus (CY) — 1 configs — 2026-12-09 14:43 UTC
-vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.133.93.227:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=storage.yandexcloud.net&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#CY%20%F0%9F%87%A8%F0%9F%87%BE%20%7C%20@v2ray_xray_configs%20%7C%20e2e31

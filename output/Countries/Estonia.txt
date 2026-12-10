@@ -2,8 +2,9 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Estonia (EE) — 4 configs — 2026-12-09 14:43 UTC
-vless://3ba290ff-83c2-47f4-8332-6de45626598b@unlodduva.mvp-rk.site:443?alpn=http%2F1.1&flow=xtls-rprx-vision&security=tls&sni=unlodduva.mvp-rk.site&type=tcp#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2072879
+# @xray_ehi_hub — Estonia (EE) — 5 configs — 2026-12-10 05:24 UTC
 vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20f56fe
-vless://6b15d456-3843-411d-9812-da7a57df4e0a@212.2.36.103:443?&security=reality&flow=xtls-rprx-vision&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&sid=a712c20c9ae9fc24&fp=firefox&sni=e9cc2et.se-p1.hopnode.icu&type=tcp&headerType=none&host=e9cc2et.se-p1.hopnode.icu&path=%2F#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20510d5
-vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20e2070
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?security=reality&encryption=none&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&headerType=none&fp=chrome&type=tcp&sni=ea3933t.fi1.h1clayd.click&sid=8bb8b79f1b956c75#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2037a5f
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?sni=ea3933t.fi1.h1clayd.click&type=tcp&sid=8bb8b79f1b956c75&headerType=none&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&encryption=none&security=reality#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20955dc
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?encryption=none&security=reality&sni=ea3933t.fi1.h1clayd.click&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&sid=8bb8b79f1b956c75&type=tcp#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20d3f4f
+vless://6b15d456-3843-411d-9812-da7a57df4e0a@212.2.36.103:443?security=reality&type=tcp&packetEncoding=none&sni=e9cc2et.se-p1.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=a712c20c9ae9fc24&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20294a3
