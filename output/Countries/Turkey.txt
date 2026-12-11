@@ -2,7 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Turkey (TR) — 3 configs — 2026-12-10 21:25 UTC
-vless://732065d9-b731-4199-95ce-232baf296246@trtn.fusetea.ir:4545?mode=auto&path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%200f66d
-vless://b5fa8497-0473-44e0-b85c-30e3151ba72a@trtn.fusetea.ir:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20a42fb
-vless://732065d9-b731-4199-95ce-232baf296246@trtn.fusetea.ir:4545?mode=auto&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%207dd8f
+# @xray_ehi_hub — Turkey (TR) — 1 configs — 2026-12-11 11:16 UTC
+vless://4c4bf903-6049-4d37-b0e4-1addc0b5e5ff@194.116.236.75:443?security=reality&encryption=none&pbk=lTSYWfP9BqaOWEsH6rXo_eu8JM0ot2CHUOyv67KDshI&headerType=none&fp=chrome&spx=%2F99188f29ea39a71&type=tcp&sni=origin-www.amazon.com&sid=12af#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20164a3

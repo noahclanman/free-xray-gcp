@@ -2,9 +2,9 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Serbia (RS) — 5 configs — 2026-12-10 21:25 UTC
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2043372
+# @xray_ehi_hub — Serbia (RS) — 5 configs — 2026-12-11 11:16 UTC
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20ee2b9
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?alpn=h2&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20ca179
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20b82c9
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@static-7wpa.sagereef.org:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20cb055
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&sni=static-7wpa.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=/#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20f3297
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2043372
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20288be
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?type=grpc&security=tls&fp=chrome&sni=store-s73x.sagereef.org&serviceName=mobile.api.Event#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%201f4cf

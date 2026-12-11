@@ -2,6 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — HTTPUPGRADE TLS — 2 configs — 2026-12-10 21:25 UTC
-vless://12f1493e-d731-481d-848e-e4c5ecbcfcc6@y7.fi-9.ccwu.cc:443?alpn=http%2F1.1&fp=chrome&host=y7.fi-9.ccwu.cc&path=%2Fq9WtwvD6zYYH36n&security=tls&sni=y7.fi-9.ccwu.cc&type=httpupgrade#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%203a3ee
+# @xray_ehi_hub — HTTPUPGRADE TLS — 3 configs — 2026-12-11 11:16 UTC
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.146.30:443?path=/75ORQgNr6jZIslIsSj&security=tls&encryption=none&insecure=0&host=3.66-02.kdns.fr&fp=chrome&type=httpupgrade&allowInsecure=0&sni=3.66-02.kdns.fr#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%206c444
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.146.30:443?path=%2F75ORQgNr6jZIslIsSj&security=tls&encryption=none&insecure=0&host=3.66-02.kdns.fr&fp=firefox&type=httpupgrade&allowInsecure=0&sni=3.66-02.kdns.fr#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2064bf4
 vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=httpupgrade&allowInsecure=0&sni=germanyhetz.onlineblog.ir#NL%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20c38ee

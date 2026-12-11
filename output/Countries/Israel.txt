@@ -1,0 +1,9 @@
+#profile-title: Israel (IL)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Israel (IL) — 4 configs — 2026-12-11 11:16 UTC
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?fp=chrome&host=c3c488t.de27.hopnode.icu&path=%2F&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&security=reality&sid=755b0495328ac861&sni=c3c488t.de27.hopnode.icu&type=tcp#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%207967d
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?security=reality&encryption=none&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&host=c3c488t.de27.hopnode.icu&headerType=none&fp=chrome&type=tcp&sni=c3c488t.de27.hopnode.icu&sid=755b0495328ac861#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20fdcbe
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?flow=xtls-rprx-vision&fp=chrome&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&security=reality&sid=583da7ff2ec7efa9&sni=betmenvpn.store&type=tcp#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%2086b81
+vless://55bd4521-3f45-4749-9855-6f37d0140984@da1c91t.es2.hopnode.icu:443?flow=xtls-rprx-vision&fp=chrome&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&security=reality&sid=495b02e4ce9bacd3&sni=da1c91t.es2.hopnode.icu&type=tcp#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20fbb8c
