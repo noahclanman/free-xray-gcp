@@ -2,8 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — TROJAN — 4 configs — 2026-12-11 11:16 UTC
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?type=tcp#HK%20%F0%9F%87%AD%F0%9F%87%B0%20%7C%20@v2ray_xray_configs%20%7C%2017fd6
-trojan://BYJqNZa-zcV4DwuboogRHBc2RknDEKHV@151.115.101.137:443?sni=static.24ip.me&type=tcp#PL%20%F0%9F%87%B5%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%2026ce4
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2048102
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20f9c7f
+# @xray_ehi_hub — TROJAN — 3 configs — 2026-12-12 04:17 UTC
+trojan://UX82473651@91.243.81.119:443?type=tcp&security=tls&sni=keen-mammal.otter826.click#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%200129c
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?host=ganniniang-hahaha.pages.dev&path=/&sni=ganniniang-hahaha.pages.dev&type=ws#CR%20%F0%9F%87%A8%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%203fe57
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%208fb80
