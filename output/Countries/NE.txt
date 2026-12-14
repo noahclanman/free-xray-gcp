@@ -2,8 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — NE (NE) — 4 configs — 2026-12-14 00:14 UTC
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443/?type=tcp&encryption=none&flow=&sni=6d0d3ct.se5.h1clayd.shop&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20fc4a4
-vless://45e66283-51ea-4184-8104-bef27b73b989@196.196.148.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=8cc3e3t.us12.safetunn.shop&fp=firefox&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI&sid=0fce982486ad9e62&type=tcp&headerType=none#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2001f18
-vless://45e66283-51ea-4184-8104-bef27b73b989@196.196.148.234:443?security=reality&encryption=none&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=8cc3e3t.us12.safetunn.shop&sid=0fce982486ad9e62#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%202267b
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&fp=chrome&headerType=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2003a86
+# @xray_ehi_hub — NE (NE) — 2 configs — 2026-12-14 12:59 UTC
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=chrome&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20609f9
+vless://55bd4521-3f45-4749-9855-6f37d0140984@196.196.148.187:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=33999at.de22.hopnode.icu&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&type=tcp&headerType=none#NE%20%F0%9F%87%B3%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20d7bc5
