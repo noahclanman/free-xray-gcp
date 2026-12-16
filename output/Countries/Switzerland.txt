@@ -2,20 +2,16 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Switzerland (CH) — 16 configs — 2026-12-15 10:45 UTC
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ%3D%3D@208.69.78.133:443#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%200fc7f
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%2098f9d
+# @xray_ehi_hub — Switzerland (CH) — 12 configs — 2026-12-16 05:05 UTC
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20312a5
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch3835.shopingggg.ir:19999#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%202cb75
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ==@208.69.78.133:443#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20c716d
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.127:19999#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%205155b
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%2098f9d
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20140e5
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%2048da0
-vless://b6bb120a-b681-43a4-a454-f9e2dcb435e2@132.243.162.162:443?flow=xtls-rprx-vision&fp=firefox&pbk=DBQ6reEwiaD6tsJabyDDOh1LXn2-O14QeGdgLh1S008&security=reality&sid=025da50467f65f4d&sni=torr-01.file-rkat.online&type=tcp#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%2079918
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%2086f2e
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?mode=auto&path=/&security=reality&encryption=none&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&type=xhttp&sni=yandex.ru&sid=77#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%206007b
 vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?fp=chrome&path=/&pbk=Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU&security=reality&sid=e5bf7369f94cab43&sni=www.apple.com&type=tcp#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%2020847
-vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?fp=firefox&pbk=Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU&security=reality&sid=e5bf7369f94cab43&sni=www.apple.com&type=raw#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20a67f6
-vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&host=ch2.skskks.top&fp=chrome&type=xhttp&sni=ch2.skskks.top#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20bf19d
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&host=ch3.skskks.top&fp=chrome&type=xhttp&sni=ch3.skskks.top#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20a393f
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-ch3523.shopingggg.ir:19999#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%2028873
-vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?mode=auto&path=/xh&security=tls&encryption=none&insecure=0&host=ch2.skskks.top&fp=chrome&type=xhttp&allowInsecure=0&sni=ch2.skskks.top#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20127d6
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?security=reality&encryption=none&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&type=grpc&sni=ch3.skskks.top&sid=81628ceb#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20b1619
-vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8443?mode=gun&security=reality&encryption=none&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&fp=chrome&type=grpc&sni=ch3.skskks.top&sid=81628ceb#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20dd091
+vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&fp=&host=yandex.ru&mode=auto&path=/&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&security=reality&sid=77&sni=yandex.ru&type=xhttp#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%202faaa
+vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&fp=&mode=auto&path=/&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&security=reality&sid=77&sni=yandex.ru&type=xhttp#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%2083015
+vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055/?type=xhttp&encryption=none&flow=&sni=yandex.ru&security=reality&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%2041109
+vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?mode=auto&path=/&security=reality&encryption=none&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&host=yandex.ru&type=xhttp&sni=yandex.ru&sid=77#CH%20%F0%9F%87%A8%F0%9F%87%AD%20%7C%20@v2ray_xray_configs%20%7C%20c04a2
