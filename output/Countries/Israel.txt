@@ -2,9 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Israel (IL) — 5 configs — 2026-12-16 15:59 UTC
+# @xray_ehi_hub — Israel (IL) — 3 configs — 2026-12-16 23:02 UTC
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.176.255.9:19999#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%2070876
-vless://eb49d7c0-b97f-470a-86eb-323587467980@fi12.h1cloud.net:25346?security=reality&encryption=none&pbk=9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-fi.floweb.club&sid=f4b172a5760c2a5a#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20fadc8
-vless://eb49d7c0-b97f-470a-86eb-323587467980@fi12.h1cloud.net:25346?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cdn-fi.floweb.club&fp=chrome&pbk=9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w&sid=f4b172a5760c2a5a&type=tcp&headerType=none#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20fc5e0
-vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20444df
-vless://a556f948-42cc-4746-9f68-9a501cf40e8b@e9cc2et.se-p1.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%203b21a
+vless://f73dadd8-e9f3-4e67-a25d-55751d217596@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20633f6
+vless://eb49d7c0-b97f-470a-86eb-323587467980@fi12.h1cloud.net:25346?security=reality&encryption=none&pbk=9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-fi.floweb.club&sid=f4b172a5760c2a5a#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%2024ad3

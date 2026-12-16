@@ -2,5 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Iran (IR) — 1 configs — 2026-12-16 15:59 UTC
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206ZlowSkNvU05JemxhVmJQaTI3SnRYTVpjemJLbmFsSVZBbWtXcHZBbE1NVT06SUxReEd2d29jbk9Zb29TeFBXOW9OcjVyN3NISTZtN1MwMDVpeFBkR04vUT0@193.58.119.99:3023#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20c7dbe
+# @xray_ehi_hub — Iran (IR) — 2 configs — 2026-12-16 23:02 UTC
+vless://8a0f9977-65ae-470b-abce-91c803a7f4ca@185.53.143.115:24491?security=reality&encryption=none&pbk=rSwagWdAlSt5E-bgKuHkQRJjHNSDPN8LUfCs3W4zEDs&headerType=none&fp=chrome&spx=/a2903489ae05c0a&type=tcp&sni=www.google.com&sid=6fdd178d020ac8a1#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2037187
+vless://074c8736-7411-4f39-9fec-8af3f52e7b4e@login.arakphone.ir:1255?security=reality&encryption=mlkem768x25519plus.native.0rtt._emBTD4o5oJ_vTiknpo7sIOKWLDyOmrL9mtiSuGoYjk&pbk=wN0rhCZIOhK--scag8LhnrEk5eDgEUQWat61ZtFcsj0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=farsroid.ir&sid=7e1e2243074d2aef#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2024a4d
