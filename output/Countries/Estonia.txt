@@ -2,6 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Estonia (EE) — 2 configs — 2026-12-16 05:05 UTC
-vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.10:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=eng.milas.top&type=tcp#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20e2379
-vless://45e66283-51ea-4184-8104-bef27b73b989@8cc3e3t.us12.safetunn.shop:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=8cc3e3t.us12.safetunn.shop&fp=firefox&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI&sid=0fce982486ad9e62&type=tcp&headerType=none&host=8cc3e3t.us12.safetunn.shop&path=%2F#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20ff82e
+# @xray_ehi_hub — Estonia (EE) — 2 configs — 2026-12-16 15:59 UTC
+vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.10:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=eng.milas.top&type=tcp#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20a6a4d
+vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.162:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=eng.milas.top&type=tcp#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20f4188

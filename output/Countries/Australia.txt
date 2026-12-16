@@ -2,10 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Australia (AU) — 6 configs — 2026-12-16 05:05 UTC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20decb3
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%204a20c
-trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%204f48a
-trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20d6714
-trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20dce36
-vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=firefox&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20da56a
+# @xray_ehi_hub — Australia (AU) — 3 configs — 2026-12-16 15:59 UTC
+trojan://UX82473651@87.121.33.113:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%207fd8d
+trojan://UX82473651@liked-doe.otter826.click:443?type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%202a215
+trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2044086
