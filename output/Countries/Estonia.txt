@@ -2,9 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Estonia (EE) — 5 configs — 2026-12-17 16:10 UTC
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2002ff0
-vmess://eyJhZGQiOiIxNTguMTczLjE5Ny42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IkVFIPCfh6rwn4eqIHwgQHYycmF5X3hyYXlfY29uZmlncyB8IGRlOWRkIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-vless://317dcdbd-41cf-48b3-a5a0-70002e0fcd44@ee22.tcpdoor.net:443?path=%2Fws&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=ee22.tcpdoor.net#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2032c67
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@5.253.176.70:19999#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%203dad0
-vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.77:443/?type=tcp&encryption=none&flow=&sni=4d4f0et.ee5.tidalnest.shop&fp=chrome&security=reality&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&packetEncoding=xudp#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20dfb2d
+# @xray_ehi_hub — Estonia (EE) — 1 configs — 2026-12-17 20:28 UTC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.16:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20591c1

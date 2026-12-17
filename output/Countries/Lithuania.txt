@@ -2,10 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Lithuania (LT) — 6 configs — 2026-12-17 16:10 UTC
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%203f16f
-vmess://eyJhZGQiOiI4Ny44Ni4yMDguMTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiTFQg8J+HsfCfh7kgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgMjE0NWUiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20664e5
+# @xray_ehi_hub — Lithuania (LT) — 2 configs — 2026-12-17 20:28 UTC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20e26e3
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20c825a
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20ac469
-vmess://eyJhZGQiOiI4Ny44Ni4yMDguOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDQ5N2E1Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIn0=

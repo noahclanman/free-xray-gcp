@@ -2,6 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Latvia (LV) — 2 configs — 2026-12-17 16:10 UTC
-vmess://eyJ2IjpudWxsLCJwcyI6IkxWIPCfh7Hwn4e7IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IGQyZjQ1IiwiYWRkIjoiODcuODIuMjA2LjE1IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJMViDwn4ex8J+HuyB8IEBSYXlkaWthbHggfCA2OEI3MkEifQ==
+# @xray_ehi_hub — Latvia (LV) — 2 configs — 2026-12-17 20:28 UTC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.206.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#LV%20%F0%9F%87%B1%F0%9F%87%BB%20%7C%20@v2ray_xray_configs%20%7C%2087470
 vmess://eyJ2IjoiMiIsInBzIjoiTFYg8J+HsfCfh7sgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgNGEyMGIiLCJhZGQiOiI4Ny44Mi4yMDYuMTUiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
