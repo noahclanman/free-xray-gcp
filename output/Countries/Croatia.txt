@@ -2,8 +2,8 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Croatia (HR) — 4 configs — 2026-12-17 09:26 UTC
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@151.145.192.109:443?security=reality&encryption=none&pbk=W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit70.eclipsecore.is&sid=d8f87a4176290377#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20879c8
+# @xray_ehi_hub — Croatia (HR) — 4 configs — 2026-12-17 16:10 UTC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.47.142.9:19999#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20f3c16
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@151.145.192.109:443?security=reality&encryption=none&pbk=W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo&headerType=&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit70.eclipsecore.is&sid=d8f87a4176290377#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2014a10
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.7:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20f70ce
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-hr8386.shopingggg.ir:19999#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%205878e
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.7:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none&host=#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20e4de2
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2022a59

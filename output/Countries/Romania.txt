@@ -2,5 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Romania (RO) — 1 configs — 2026-12-17 09:26 UTC
-vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiUk8g8J+Ht/Cfh7QgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgNWRhODQiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+# @xray_ehi_hub — Romania (RO) — 1 configs — 2026-12-17 16:10 UTC
+vless://39a3a902-ac58-4039-8556-a16f7ee3d0fe@162.249.125.152:443?security=reality&encryption=none&pbk=EJs7N_nnKvhzDvtMpbztdeE8b_KZUxSC8DVTo0Qq5V4&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=312cc83c#RO%20%F0%9F%87%B7%F0%9F%87%B4%20%7C%20@v2ray_xray_configs%20%7C%200db84

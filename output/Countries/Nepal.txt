@@ -2,5 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Nepal (NP) — 1 configs — 2026-12-17 09:26 UTC
+# @xray_ehi_hub — Nepal (NP) — 1 configs — 2026-12-17 16:10 UTC
 vmess://eyJ2IjoiMiIsInBzIjoiTlAg8J+Hs/Cfh7UgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgZGQ0MjciLCJhZGQiOiIxNDcuMTM2Ljg2LjYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0=
