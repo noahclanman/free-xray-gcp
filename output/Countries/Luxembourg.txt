@@ -2,7 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Luxembourg (LU) — 3 configs — 2026-12-16 23:02 UTC
+# @xray_ehi_hub — Luxembourg (LU) — 2 configs — 2026-12-17 03:08 UTC
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.198.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#LU%20%F0%9F%87%B1%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20c6042
-vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@85.234.84.227:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=wargaming.net&fp=chrome&security=reality&pbk=Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc&sid=c28fef206ef396db#LU%20%F0%9F%87%B1%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20adffe
-vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@fi-pool-rw.hpdata.click:443?security=reality&encryption=none&pbk=Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=wargaming.net&sid=c28fef206ef396db#LU%20%F0%9F%87%B1%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2055370
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.198.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#LU%20%F0%9F%87%B1%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%200dce3

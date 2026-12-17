@@ -2,19 +2,19 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — TROJAN — 15 configs — 2026-12-16 23:02 UTC
-trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@v2ray_xray_configs%20%7C%20370b1
-trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@v2ray_xray_configs%20%7C%20ff2d8
-trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@v2ray_xray_configs%20%7C%20630cb
+# @xray_ehi_hub — TROJAN — 15 configs — 2026-12-17 03:08 UTC
+trojan://UX82473651@94.177.131.173:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@v2ray_xray_configs%20%7C%209067a
+trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#HK%20%F0%9F%87%AD%F0%9F%87%B0%20%7C%20@v2ray_xray_configs%20%7C%202c8cd
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&type=tcp#HK%20%F0%9F%87%AD%F0%9F%87%B0%20%7C%20@v2ray_xray_configs%20%7C%200aa0b
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%209b1f2
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?allowInsecure=1&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20806c7
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#GB%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20@v2ray_xray_configs%20%7C%20c65d2
-trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%200979b
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&path=/#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%207ea48
-trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20f278b
-trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20060b5
-trojan://UX82473651@87.121.33.34:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%202ea57
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hk.catxstar.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20b698f
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20d018e
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=t21.emnode.top#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%200abd2
+trojan://UX82473651@inviting-serval.otter826.click:443?sni=inviting-serval.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20df292
+trojan://UX82473651@glad-mallard.otter826.click:443?sni=glad-mallard.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20a6202
+trojan://UX82473651@inviting-serval.otter826.click:443?type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20aa0ce
+trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443/?type=ws&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&allowInsecure=1#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%209e7bb
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?sni=hk.catxstar.com&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2069d31
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20946e0
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2048102
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20da85d
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%20e25db
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&path=/trojan-cf&Host=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%201aa73
