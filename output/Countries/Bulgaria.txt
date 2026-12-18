@@ -2,6 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Bulgaria (BG) — 2 configs — 2026-12-18 16:14 UTC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.22.99.9:19999#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%20b6d14
-vmess://eyJhZGQiOiI4Mi4yMi45OS4xNSIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOjExMzcxLCJwcyI6IkJHIPCfh6fwn4esIHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDVkMDM4Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwibmFtZSI6IkJHIPCfh6fwn4esIHwgQFJheWRpa2FseCB8IDIwMENFQSJ9
+# @xray_ehi_hub — Bulgaria (BG) — 2 configs — 2026-12-18 20:51 UTC
+vless://fa95793c-2bf4-4286-953c-ada3f7623edb@p1real4.greewebservices.ir:1260?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%20f8b4e
+vless://fa95793c-2bf4-4286-953c-ada3f7623edb@p11real3.greewebservices.ir:1040?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%2046dc0
