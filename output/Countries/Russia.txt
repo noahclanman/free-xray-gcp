@@ -1,0 +1,7 @@
+#profile-title: Russia (RU)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Russia (RU) — 2 configs — 2026-12-18 10:08 UTC
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@lve.chick-chirik.com:443?security=reality&encryption=none&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lv-forward-test.chick-chirik.com&sid=14cb261561314187#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20c30d5
+vless://188f83ee-2c07-410e-b4fa-186cd4e85c19@45.131.41.209:443?security=reality&encryption=none&pbk=0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=park-notes.online&sid=468c24cd9125cb78#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20d24ce
