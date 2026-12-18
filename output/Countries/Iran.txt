@@ -2,6 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Iran (IR) — 2 configs — 2026-12-18 10:08 UTC
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZFFyd3Z1aUlxUGZ6b0c5bkxKdlk1THpRSF9uSXFmaQ@tunel.new.admni.ir:1122#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%200b93d
-vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?alpn=http/1.1&fp=chrome&host=uk.safebridge.ir&path=/&security=tls&sni=uk.safebridge.ir&type=ws#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%204ec6c
+# @xray_ehi_hub — Iran (IR) — 3 configs — 2026-12-18 16:14 UTC
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space&path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20f5c4f
+vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=uk.safebridge.ir&fp=random&type=ws&allowInsecure=0&sni=uk.safebridge.ir#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%209a6cb
+vmess://eyJhZGQiOiI0NS4xMzEuNC4yNTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6Ijg0NDMiLCJwcyI6IklSIPCfh67wn4e3IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IGIzMjg0Iiwic2N5IjoiYXV0byIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
