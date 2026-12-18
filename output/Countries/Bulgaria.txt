@@ -2,6 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Bulgaria (BG) — 2 configs — 2026-12-17 23:55 UTC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.22.99.9:19999#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%20b6d14
+# @xray_ehi_hub — Bulgaria (BG) — 2 configs — 2026-12-18 03:40 UTC
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.22.99.9:19999#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%208ca0b
+vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%20b98ca

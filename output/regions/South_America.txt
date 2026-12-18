@@ -2,7 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — SOUTH AMERICA — 3 configs — 2026-12-17 23:55 UTC
-vmess://eyJhZGQiOiI3OC4xMDUuMTE0LjE1IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6MTEzNzEsInBzIjoiQ08g8J+HqPCfh7QgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgMDlmNWMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiQ08g8J+HqPCfh7QgfCBAUmF5ZGlrYWx4IHwgODgzMDYzIn0=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#AR%20%F0%9F%87%A6%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2020478
-vmess://eyJhZGQiOiIxMDMuODguMjMyLjU1IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjpudWxsLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJCUiDwn4en8J+HtyB8IEBSYXlkaWthbHggfCAwMjQ4REYiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjEyNzAsInBzIjoiQlIg8J+Hp/Cfh7cgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgNDU1ZTMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ==
+# @xray_ehi_hub — SOUTH AMERICA — 2 configs — 2026-12-18 03:40 UTC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@103.14.27.77:19999#BR%20%F0%9F%87%A7%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20479b0
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.22.83.129:19999#AR%20%F0%9F%87%A6%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20016f8
