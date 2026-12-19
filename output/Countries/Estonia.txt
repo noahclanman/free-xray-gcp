@@ -1,0 +1,6 @@
+#profile-title: Estonia (EE)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Estonia (EE) — 1 configs — 2026-12-19 05:41 UTC
+vless://45e66283-51ea-4184-8104-bef27b73b989@79.182.72.146:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&host=6eceedt.tr2.safetunn.shop&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%2019c28
