@@ -2,6 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Iceland (IS) — 2 configs — 2026-12-19 11:28 UTC
-vmess://eyJhZGQiOiIxNTguMTczLjE5OS42IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjoiY2hyb21lIiwiaG9zdCI6bnVsbCwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiSVMg8J+HrvCfh7ggfCBAUmF5ZGlrYWx4IHwgMDFDM0MxIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMTM3MSwicHMiOiJJUyDwn4eu8J+HuCB8IEB2MnJheV94cmF5X2NvbmZpZ3MgfCBlNGIxMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.199.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#IS%20%F0%9F%87%AE%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20ce200
+# @xray_ehi_hub — Iceland (IS) — 3 configs — 2026-12-19 16:09 UTC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.199.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#IS%20%F0%9F%87%AE%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20c9575
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-is2301.shopingggg.ir:19999#IS%20%F0%9F%87%AE%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%201bc95
+vmess://eyJhZGQiOiJsZXZpa28taXMzNjMzLnNob3BpbmdnZ2cuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IklTIPCfh67wn4e4IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IGUyNTYzIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
