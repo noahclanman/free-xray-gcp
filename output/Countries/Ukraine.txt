@@ -2,7 +2,9 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Ukraine (UA) — 3 configs — 2026-12-19 16:09 UTC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@143.244.46.241:19999#UA%20%F0%9F%87%BA%F0%9F%87%A6%20%7C%20@v2ray_xray_configs%20%7C%20e1cac
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-ua6265.shopingggg.ir:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#UA%20%F0%9F%87%BA%F0%9F%87%A6%20%7C%20@v2ray_xray_configs%20%7C%20dea64
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.7:52014?encryption=none&type=tcp&security=reality&headerType=none&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision#UA%20%F0%9F%87%BA%F0%9F%87%A6%20%7C%20@v2ray_xray_configs%20%7C%2057ce3
+# @xray_ehi_hub — Ukraine (UA) — 5 configs — 2026-12-19 19:45 UTC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.237.18:19999#UA%20%F0%9F%87%BA%F0%9F%87%A6%20%7C%20@v2ray_xray_configs%20%7C%20eab74
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.237.9:19999#UA%20%F0%9F%87%BA%F0%9F%87%A6%20%7C%20@v2ray_xray_configs%20%7C%20c2d4e
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#UA%20%F0%9F%87%BA%F0%9F%87%A6%20%7C%20@v2ray_xray_configs%20%7C%207e864
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#UA%20%F0%9F%87%BA%F0%9F%87%A6%20%7C%20@v2ray_xray_configs%20%7C%206a8b9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-ua6265.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#UA%20%F0%9F%87%BA%F0%9F%87%A6%20%7C%20@v2ray_xray_configs%20%7C%2095003

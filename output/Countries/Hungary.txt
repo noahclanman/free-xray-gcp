@@ -1,0 +1,6 @@
+#profile-title: Hungary (HU)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Hungary (HU) — 1 configs — 2026-12-19 19:45 UTC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#HU%20%F0%9F%87%AD%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%202fbf2
