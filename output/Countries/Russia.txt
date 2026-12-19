@@ -2,7 +2,10 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Russia (RU) — 3 configs — 2026-12-18 20:51 UTC
+# @xray_ehi_hub — Russia (RU) — 6 configs — 2026-12-19 00:11 UTC
+vless://4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859@130.193.35.57:9098?security=reality&encryption=none&pbk=uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=promelec.ru&sid=34a4c32f#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%203db06
+vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?security=reality&encryption=none&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.logitech.com&sid=f78bf48629ccc913#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20b5e70
+vless://a59b0fe9-0a8f-4582-89a1-acf4a5044dd7@87.242.127.51:12496?security=reality&encryption=none&pbk=M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl29.static-s3.org&sid=8e9a2ce5d3aafcbd#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2059da0
+vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@94.141.162.76:4443?security=reality&encryption=none&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=3f645109a2aeec5c#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2095264
 vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@94.141.162.76:4443?security=reality&encryption=none&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=3f645109a2aeec5c#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20bdc5d
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20d7004
-vless://a59b0fe9-0a8f-4582-89a1-acf4a5044dd7@87.242.127.51:12496?security=reality&encryption=none&pbk=M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl29.static-s3.org&sid=8e9a2ce5d3aafcbd#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2059da0
