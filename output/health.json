@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-19T19:45:41Z",
-  "duration_seconds": 593.5,
+  "updated_at": "2026-12-19T22:50:08Z",
+  "duration_seconds": 544.6,
   "xray": "Xray 26.11.9 (Xray, Penetrates Everything.) 676eaf6 (go1.27.3 linux/amd64)",
   "geoip": "db-ip country lite",
   "sources": {
@@ -14,12 +14,12 @@
     ]
   },
   "counts": {
-    "links_collected": 43953,
-    "unique": 19493,
+    "links_collected": 44231,
+    "unique": 19465,
     "on_gcp": 11,
-    "tcp_reachable": 10912,
-    "tested": 2375,
+    "tcp_reachable": 10776,
+    "tested": 2258,
     "working": 1000,
-    "published": 959
+    "published": 958
   }
 }

@@ -2,8 +2,12 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Finland (FI) — 4 configs — 2026-12-19 19:45 UTC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@107.149.35.18:19999#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%20f07d3
+# @xray_ehi_hub — Finland (FI) — 8 configs — 2026-12-19 22:50 UTC
+vmess://eyJhZGQiOiIxMDcuMTQ5LjM1LjYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiRkkg8J+Hq/Cfh64gfCBAdjJyYXlfeHJheV9jb25maWdzIHwgZDg2NjQiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?encryption=none&fp=firefox&mode=auto&security=tls&sni=a7db48c8.adhara.sarl&type=xhttp#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%201bfae
 vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?path=/xh&security=tls&alpn=h2&encryption=none&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%203b348
-vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?alpn=h2&encryption=none&fp=chrome&host=fi1.detectivegame.world&path=/xh&security=tls&sni=fi1.detectivegame.world&type=xhttp#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%204072b
+vmess://eyJ2IjoiMiIsInBzIjoiRkkg8J+Hq/Cfh64gfCBAdjJyYXlfeHJheV9jb25maWdzIHwgNTFiODgiLCJhZGQiOiIxODUuMjEyLjE0OS43IiwicG9ydCI6IjUyMDgwIiwiaWQiOiJlYzNjOGI5Ny1mMzA4LTRmZWUtYWExNi05NWUyYzc1OTVhY2QiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJodHRwIiwidGxzIjoiIiwiYWxwbiI6IiIsInBhdGgiOiIvM3gifQ==
+vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?security=reality&encryption=none&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi.nepulsed.org&sid=2d68a3ea032368b8#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%207448d
+vmess://eyJ2IjoiMiIsInBzIjoiRkkg8J+Hq/Cfh64gfCBAdjJyYXlfeHJheV9jb25maWdzIHwgOTVlM2QiLCJhZGQiOiIxODUuMjEyLjE0OS43IiwicG9ydCI6IjIwNTMiLCJpZCI6ImFlYjNjMDE5LWFlODMtNDY3Ny1hZjk3LTg0NmJhYTc4N2FkNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Imh0dHAiLCJ0bHMiOiIiLCJwYXRoIjoiLzN4In0=
 vless://64f59576-d568-4ef5-a041-83aad7f48f99@31.76.19.245:24445?mode=auto&path=/20bc1d07aa38&security=reality&encryption=none&pbk=RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA&type=xhttp&sni=www.microsoft.com&sid=5643afdd2793a08c#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%20e74ee
+vless://68f19048-f4e6-4556-a758-ec22f30cc236@45.83.84.66:880?encryption=mlkem768x25519plus.native.0rtt.Jj83QW2a3F-Qxy1YVVjm63_xqdMtM1eeCBGwzSGVZVw&security=none&type=tcp&headerType=none#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%20c6f51
