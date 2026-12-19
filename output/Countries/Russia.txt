@@ -2,9 +2,8 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Russia (RU) — 5 configs — 2026-12-19 05:41 UTC
+# @xray_ehi_hub — Russia (RU) — 4 configs — 2026-12-19 11:28 UTC
+vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@94.141.162.76:4443?security=reality&encryption=none&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=3f645109a2aeec5c#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20cb1ae
+vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@94.141.162.76:4443?security=reality&encryption=none&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=3f645109a2aeec5c#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20bdc5d
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.32:443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20c100e
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%204e89c
-vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?alpn=h2,http/1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=figuno.karzino-connected.com&type=tcp#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20d1f21
-vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?security=reality&encryption=none&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.logitech.com&sid=f78bf48629ccc913#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20b5e70
-vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@188.225.84.213:443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs&security=reality&sid=8c0c9c38452f4c74&sni=ok.ru&type=raw#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20ebdc1
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.130:443?mode=gun&security=reality&encryption=none&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&fp=chrome&type=grpc&serviceName=google.storage.v2.Storage&sni=api-05.maxcdn.lc&sid=316d0a3751f3122d#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20902e7

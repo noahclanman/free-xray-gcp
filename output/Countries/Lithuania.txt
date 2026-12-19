@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Lithuania (LT) — 3 configs — 2026-12-19 05:41 UTC
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%208cb21
-vmess://eyJhZGQiOiI4Ny44Ni4yMDguMTUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiTFQg8J+HsfCfh7kgfCBAUmF5ZGlrYWx4IHwgNjdCNDM5IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDY3OGJkIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%2008e16
+# @xray_ehi_hub — Lithuania (LT) — 3 configs — 2026-12-19 11:28 UTC
+vmess://eyJ2IjpudWxsLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IGQ3MmEyIiwiYWRkIjoiODcuODYuMjA4LjgiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6bnVsbCwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiTFQg8J+HsfCfh7kgfCBAUmF5ZGlrYWx4IHwgOTY0QjM2In0=
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20ecff5
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&fp=chrome&sni=tgju.org&sid=261c#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%20a4f1b

@@ -1,0 +1,6 @@
+#profile-title: Greece (GR)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Greece (GR) — 1 configs — 2026-12-19 11:28 UTC
+vmess://eyJ2IjpudWxsLCJwcyI6IkdSIPCfh6zwn4e3IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDcwYjY2IiwiYWRkIjoiODIuNDcuMTc5LjI0IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiR1Ig8J+HrPCfh7cgfCBAUmF5ZGlrYWx4IHwgRTQ5N0NDIn0=
