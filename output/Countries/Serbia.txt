@@ -2,7 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Serbia (RS) — 3 configs — 2026-12-19 22:50 UTC
-vmess://eyJ2IjpudWxsLCJwcyI6IlJTIPCfh7fwn4e4IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDdjYmRiIiwiYWRkIjoiODcuODYuMjEwLjE1IiwicG9ydCI6MTEzNzEsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjpudWxsLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJSUyDwn4e38J+HuCB8IEBSYXlkaWthbHggfCBFOTQxMjAifQ==
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.210.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#RS%20%F0%9F%87%B7%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%203fbb2
-vmess://eyJhZGQiOiI4Ny44Ni4yMTAuOCIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOjEyNzAsInBzIjoiUlMg8J+Ht/Cfh7ggfCBAdjJyYXlfeHJheV9jb25maWdzIHwgYmJjZGYiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiUlMg8J+Ht/Cfh7ggfCBAUmF5ZGlrYWx4IHwgNkEwNkQxIn0=
+# @xray_ehi_hub — Serbia (RS) — 1 configs — 2026-12-20 01:44 UTC
+vmess://eyJ2IjoiMiIsInBzIjoiUlMg8J+Ht/Cfh7ggfCBAdjJyYXlfeHJheV9jb25maWdzIHwgY2NiZWEiLCJhZGQiOiI4Ny44Ni4yMTAuOCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9

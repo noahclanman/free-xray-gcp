@@ -1,0 +1,6 @@
+#profile-title: Argentina (AR)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Argentina (AR) — 1 configs — 2026-12-20 01:44 UTC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#AR%20%F0%9F%87%A6%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20bb54c

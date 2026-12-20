@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Israel (IL) — 3 configs — 2026-12-19 22:50 UTC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.9:19999#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20f4bce
-vmess://eyJ2IjoiMiIsInBzIjoiSUwg8J+HrvCfh7EgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgY2E1NzIiLCJhZGQiOiI3OS4xNzYuMjU1LjE1IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp&headerType=none&host=5d0319t.nl7.h1clayd.click&path=%2F#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%2027177
+# @xray_ehi_hub — Israel (IL) — 3 configs — 2026-12-20 01:44 UTC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.18:19999#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20e28fd
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-il7994.shopingggg.ir:19999#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%202a708
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.176.255.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#IL%20%F0%9F%87%AE%F0%9F%87%B1%20%7C%20@v2ray_xray_configs%20%7C%20eaf6b
