@@ -2,7 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Romania (RO) — 3 configs — 2026-12-20 01:44 UTC
-vmess://eyJhZGQiOiIxNzIuMTExLjEzMC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IlJPIPCfh7fwn4e0IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDIyMmQ2Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiIsIm5hbWUiOiJSTyDwn4e38J+HtCB8IEBSYXlkaWthbHggfCA4QTMwRDAifQ==
-vless://a11fcb74-7ad3-5f29-acb0-d8d86e927572@79.108.166.145:443?security=reality&encryption=none&pbk=4UVIdEjl3Ci7XpCcdaBn3MErnTD3-8Jp5_d-dGlLZ2Y&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=09eec59cd6cf3fd1#RO%20%F0%9F%87%B7%F0%9F%87%B4%20%7C%20@v2ray_xray_configs%20%7C%20a0d23
-vless://a11fcb74-7ad3-5f29-acb0-d8d86e927572@79.108.166.145:443?security=reality&encryption=none&pbk=4UVIdEjl3Ci7XpCcdaBn3MErnTD3-8Jp5_d-dGlLZ2Y&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=09eec59cd6cf3fd1#RO%20%F0%9F%87%B7%F0%9F%87%B4%20%7C%20@v2ray_xray_configs%20%7C%208d50a
+# @xray_ehi_hub — Romania (RO) — 1 configs — 2026-12-20 07:36 UTC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.130.18:19999#RO%20%F0%9F%87%B7%F0%9F%87%B4%20%7C%20@v2ray_xray_configs%20%7C%2094a36
