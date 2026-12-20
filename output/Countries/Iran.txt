@@ -1,0 +1,6 @@
+#profile-title: Iran (IR)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
+# @xray_ehi_hub — Iran (IR) — 1 configs — 2026-12-20 13:47 UTC
+vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=uk.safebridge.ir&fp=chrome&type=ws&allowInsecure=0&sni=uk.safebridge.ir#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2054a7d
