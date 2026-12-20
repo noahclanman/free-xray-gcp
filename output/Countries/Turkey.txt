@@ -2,8 +2,8 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Turkey (TR) — 4 configs — 2026-12-20 13:47 UTC
-vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IlRSIPCfh7nwn4e3IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IGRlMGQzIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+# @xray_ehi_hub — Turkey (TR) — 4 configs — 2026-12-20 18:15 UTC
 vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiVFIg8J+HufCfh7cgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgYmE3N2EiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-tr2190.shopingggg.ir:19999#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20816d3
+vless://55bd4521-3f45-4749-9855-6f37d0140984@188.132.174.143:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&security=reality&sid=4fe1be6dc5eb3a59&sni=c739cet.pl6.hopnode.icu&type=tcp#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2097787
 vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IlRSIPCfh7nwn4e3IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDcyZmJmIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?security=reality&encryption=none&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&sid=35743ad235e9b7aa#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%20afffb

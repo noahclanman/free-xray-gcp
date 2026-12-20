@@ -2,5 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Croatia (HR) — 1 configs — 2026-12-20 13:47 UTC
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@151.145.192.109:443?security=reality&encryption=none&pbk=W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo&headerType=&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit70.eclipsecore.is&sid=d8f87a4176290377#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2014a10
+# @xray_ehi_hub — Croatia (HR) — 2 configs — 2026-12-20 18:15 UTC
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.16:52014?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%205972c
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@151.145.192.109:443?security=reality&encryption=none&pbk=W1F26bsbRDoMViVwcUoQ367J2B10WQbCMQgpgQaWeBo&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit70.eclipsecore.is&sid=d8f87a4176290377#HR%20%F0%9F%87%AD%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2095381
