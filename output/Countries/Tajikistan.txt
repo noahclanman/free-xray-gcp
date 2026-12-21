@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Tajikistan (TJ) — 3 configs — 2026-12-20 21:58 UTC
-vmess://eyJ2IjpudWxsLCJwcyI6IlRKIPCfh7nwn4evIHwgQHYycmF5X3hyYXlfY29uZmlncyB8IGZkZDgxIiwiYWRkIjoiMTg2LjI0MS4xOTAuOCIsInBvcnQiOjEyNzAsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoieG1maGxweS5jb20iLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOm51bGwsIm5hbWUiOiJUSiDwn4e58J+HryB8IEBSYXlkaWthbHggfCA2RUJCRTMifQ==
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.241.190.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#TJ%20%F0%9F%87%B9%F0%9F%87%AF%20%7C%20@v2ray_xray_configs%20%7C%205c240
+# @xray_ehi_hub — Tajikistan (TJ) — 3 configs — 2026-12-21 01:00 UTC
 vmess://eyJ2IjoiMiIsInBzIjoiVEog8J+HufCfh68gfCBAdjJyYXlfeHJheV9jb25maWdzIHwgZjQ5YzUiLCJhZGQiOiIxODYuMjQxLjE5MC44IiwicG9ydCI6IjEyNzAiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoieG1maGxweS5jb20ifQ==
+vmess://eyJhZGQiOiIxODYuMjQxLjE5MC44IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiVEog8J+HufCfh68gfCBAdjJyYXlfeHJheV9jb25maWdzIHwgNzVkZTciLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.241.190.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#TJ%20%F0%9F%87%B9%F0%9F%87%AF%20%7C%20@v2ray_xray_configs%20%7C%20a156f

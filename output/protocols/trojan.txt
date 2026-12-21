@@ -2,10 +2,10 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — TROJAN — 6 configs — 2026-12-20 21:58 UTC
-trojan://UX82473651@45.135.228.80:443?allowInsecure=1&sni=faithful-lemming.otter826.click&type=tcp#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%20754c3
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%20e7c80
+# @xray_ehi_hub — TROJAN — 6 configs — 2026-12-21 01:00 UTC
+trojan://xhl549341@104.18.43.174:443?security=tls&alpn=h3&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=tro.baiyi.cloudns.org#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%202d623
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%209b1f2
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#GB%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20@v2ray_xray_configs%20%7C%200a624
-trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20f278b
-trojan://UX82473651@87.121.33.206:443?allowInsecure=1&sni=inviting-serval.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%2071bba
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%208fb80
+trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443/?type=ws&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&allowInsecure=1#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%209e7bb
+trojan://UX82473651@liked-doe.otter826.click:443?type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%202a215
+trojan://c08498df-c401-4371-b517-159ccd497137@172.67.128.53:2087?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Floc-0%3Fed%3D2048&security=tls&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2024afb

@@ -2,6 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — XHTTP TLS — 2 configs — 2026-12-20 21:58 UTC
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&path=%2Fxh&security=tls&encryption=none&insecure=0&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%2031e28
-vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?mode=auto&path=/xh&security=tls&encryption=none&insecure=0&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%209bae5
+# @xray_ehi_hub — XHTTP TLS — 3 configs — 2026-12-21 01:00 UTC
+vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?path=/xh&security=tls&alpn=h2&encryption=none&host=fi1.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi1.detectivegame.world#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%203b348
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?encryption=none&fp=firefox&mode=auto&security=tls&sni=a7db48c8.adhara.sarl&type=xhttp#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20@v2ray_xray_configs%20%7C%201bfae
+vless://ca1c6afd-ec5c-4784-a1c8-9730b9b8d745@u5.0k0.ccwu.cc:443?encryption=none&security=tls&sni=u5.0k0.ccwu.cc&fp=chrome&alpn=h2&type=xhttp&host=u5.0k0.ccwu.cc&path=%2FfI7TY8M4lXR0IYNj2zxFS6&mode=auto#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%204eea8

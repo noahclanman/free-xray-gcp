@@ -1,21 +1,21 @@
 {
   "repo": "noahclanman/free-xray-gcp",
   "brand": "@xray_ehi_hub",
-  "updated_at": "2026-12-20T21:58:25Z",
+  "updated_at": "2026-12-21T01:00:36Z",
   "update_interval_minutes": 30,
   "eligibility": "every config opened a real HTTP request through xray",
   "raw_base": "https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output",
   "mirror_base": "https://cdn.jsdelivr.net/gh/noahclanman/free-xray-gcp@main/output",
   "categories": {
     "all": {
-      "count": 972,
+      "count": 980,
       "files": {
         "configs_txt": "all/configs.txt",
         "configs_base64": "all/configs_base64.txt"
       }
     },
     "fast": {
-      "count": 604,
+      "count": 484,
       "files": {
         "configs_txt": "fast/configs.txt",
         "configs_base64": "fast/configs_base64.txt"
@@ -29,7 +29,7 @@
       }
     },
     "protocols/shadowsocks": {
-      "count": 232,
+      "count": 237,
       "files": {
         "configs_txt": "protocols/shadowsocks.txt",
         "configs_base64": "protocols/shadowsocks_base64.txt"
@@ -43,14 +43,14 @@
       }
     },
     "protocols/vless": {
-      "count": 338,
+      "count": 317,
       "files": {
         "configs_txt": "protocols/vless.txt",
         "configs_base64": "protocols/vless_base64.txt"
       }
     },
     "protocols/vmess": {
-      "count": 396,
+      "count": 420,
       "files": {
         "configs_txt": "protocols/vmess.txt",
         "configs_base64": "protocols/vmess_base64.txt"
@@ -64,70 +64,77 @@
       }
     },
     "transports/grpc_reality": {
-      "count": 2,
+      "count": 1,
       "files": {
         "configs_txt": "transports/grpc_reality.txt",
         "configs_base64": "transports/grpc_reality_base64.txt"
       }
     },
     "transports/grpc_tls": {
-      "count": 8,
+      "count": 10,
       "files": {
         "configs_txt": "transports/grpc_tls.txt",
         "configs_base64": "transports/grpc_tls_base64.txt"
       }
     },
+    "transports/httpupgrade_tls": {
+      "count": 1,
+      "files": {
+        "configs_txt": "transports/httpupgrade_tls.txt",
+        "configs_base64": "transports/httpupgrade_tls_base64.txt"
+      }
+    },
     "transports/non_tls": {
-      "count": 308,
+      "count": 317,
       "files": {
         "configs_txt": "transports/non_tls.txt",
         "configs_base64": "transports/non_tls_base64.txt"
       }
     },
     "transports/reality": {
-      "count": 310,
+      "count": 295,
       "files": {
         "configs_txt": "transports/reality.txt",
         "configs_base64": "transports/reality_base64.txt"
       }
     },
     "transports/tcp_reality": {
-      "count": 299,
+      "count": 289,
       "files": {
         "configs_txt": "transports/tcp_reality.txt",
         "configs_base64": "transports/tcp_reality_base64.txt"
       }
     },
     "transports/tcp_tls": {
-      "count": 322,
+      "count": 330,
       "files": {
         "configs_txt": "transports/tcp_tls.txt",
         "configs_base64": "transports/tcp_tls_base64.txt"
       }
     },
     "transports/tls": {
-      "count": 354,
+      "count": 368,
       "files": {
         "configs_txt": "transports/tls.txt",
         "configs_base64": "transports/tls_base64.txt"
       }
     },
     "transports/ws_tls": {
-      "count": 22,
+      "count": 24,
       "files": {
         "configs_txt": "transports/ws_tls.txt",
         "configs_base64": "transports/ws_tls_base64.txt"
       }
     },
     "transports/xhttp_reality": {
-      "count": 9,
+      "count": 5,
       "files": {
         "configs_txt": "transports/xhttp_reality.txt",
         "configs_base64": "transports/xhttp_reality_base64.txt"
       }
     },
     "transports/xhttp_tls": {
-      "count": 2,
+      "count": 3,
       "files": {
         "configs_txt": "transports/xhttp_tls.txt",
         "configs_base64": "transports/xhttp_tls_base64.txt"
@@ -135,30 +142,32 @@
     }
   },
   "protocols": {
-    "vmess": 396,
-    "vless": 338,
-    "shadowsocks": 232,
+    "vmess": 420,
+    "vless": 317,
+    "shadowsocks": 237,
     "trojan": 6
   },
   "transports": {
-    "tcp": 910,
-    "tcp_tls": 322,
-    "tcp_reality": 299,
-    "ws": 41,
-    "ws_tls": 22,
-    "xhttp": 11,
-    "grpc": 10,
-    "xhttp_reality": 9,
-    "grpc_tls": 8,
-    "xhttp_tls": 2,
-    "grpc_reality": 2
+    "tcp": 908,
+    "tcp_tls": 330,
+    "tcp_reality": 289,
+    "ws": 52,
+    "ws_tls": 24,
+    "grpc": 11,
+    "grpc_tls": 10,
+    "xhttp": 8,
+    "xhttp_reality": 5,
+    "xhttp_tls": 3,
+    "grpc_reality": 1,
+    "httpupgrade": 1,
+    "httpupgrade_tls": 1
   },
   "regions": {
-    "Europe": 433,
-    "North America": 425,
-    "Asia": 101,
-    "South America": 5,
-    "Oceania": 5,
+    "Europe": 435,
+    "North America": 426,
+    "Asia": 104,
+    "South America": 6,
+    "Oceania": 6,
     "Africa": 3
   },
   "countries": [
@@ -167,7 +176,7 @@
       "name": "United States",
       "flag": "🇺🇸",
       "region": "North America",
-      "count": 388,
+      "count": 378,
       "file": "Countries/United_States.txt"
     },
     {
@@ -175,7 +184,7 @@
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "region": "Europe",
-      "count": 81,
+      "count": 82,
       "file": "Countries/United_Kingdom.txt"
     },
     {
@@ -183,7 +192,7 @@
       "name": "The Netherlands",
       "flag": "🇳🇱",
       "region": "Europe",
-      "count": 71,
+      "count": 74,
       "file": "Countries/The_Netherlands.txt"
     },
     {
@@ -191,71 +200,63 @@
       "name": "Germany",
       "flag": "🇩🇪",
       "region": "Europe",
-      "count": 63,
+      "count": 68,
       "file": "Countries/Germany.txt"
-    },
-    {
-      "code": "FR",
-      "name": "France",
-      "flag": "🇫🇷",
-      "region": "Europe",
-      "count": 47,
-      "file": "Countries/France.txt"
     },
     {
       "code": "CA",
       "name": "Canada",
       "flag": "🇨🇦",
       "region": "North America",
-      "count": 33,
+      "count": 47,
       "file": "Countries/Canada.txt"
     },
     {
-      "code": "SG",
-      "name": "Singapore",
-      "flag": "🇸🇬",
-      "region": "Asia",
-      "count": 29,
-      "file": "Countries/Singapore.txt"
-    },
-    {
-      "code": "BE",
-      "name": "Belgium",
-      "flag": "🇧🇪",
+      "code": "FR",
+      "name": "France",
+      "flag": "🇫🇷",
       "region": "Europe",
-      "count": 23,
-      "file": "Countries/Belgium.txt"
-    },
-    {
-      "code": "IT",
-      "name": "Italy",
-      "flag": "🇮🇹",
-      "region": "Europe",
-      "count": 23,
-      "file": "Countries/Italy.txt"
+      "count": 32,
+      "file": "Countries/France.txt"
     },
     {
       "code": "JP",
       "name": "Japan",
       "flag": "🇯🇵",
       "region": "Asia",
-      "count": 21,
+      "count": 32,
       "file": "Countries/Japan.txt"
     },
     {
-      "code": "CH",
-      "name": "Switzerland",
-      "flag": "🇨🇭",
+      "code": "IT",
+      "name": "Italy",
+      "flag": "🇮🇹",
       "region": "Europe",
+      "count": 29,
+      "file": "Countries/Italy.txt"
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "flag": "🇧🇪",
+      "region": "Europe",
+      "count": 22,
+      "file": "Countries/Belgium.txt"
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "flag": "🇸🇬",
+      "region": "Asia",
       "count": 20,
-      "file": "Countries/Switzerland.txt"
+      "file": "Countries/Singapore.txt"
     },
     {
       "code": "SE",
       "name": "Sweden",
       "flag": "🇸🇪",
       "region": "Europe",
-      "count": 19,
+      "count": 17,
       "file": "Countries/Sweden.txt"
     },
     {
@@ -263,80 +264,96 @@
       "name": "Spain",
       "flag": "🇪🇸",
       "region": "Europe",
-      "count": 17,
+      "count": 16,
       "file": "Countries/Spain.txt"
     },
     {
-      "code": "HK",
-      "name": "Hong Kong",
-      "flag": "🇭🇰",
-      "region": "Asia",
-      "count": 13,
-      "file": "Countries/Hong_Kong.txt"
-    },
-    {
-      "code": "FI",
-      "name": "Finland",
-      "flag": "🇫🇮",
+      "code": "CH",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
       "region": "Europe",
-      "count": 6,
-      "file": "Countries/Finland.txt"
-    },
-    {
-      "code": "TR",
-      "name": "Turkey",
-      "flag": "🇹🇷",
-      "region": "Asia",
-      "count": 6,
-      "file": "Countries/Turkey.txt"
+      "count": 15,
+      "file": "Countries/Switzerland.txt"
     },
     {
       "code": "AT",
       "name": "Austria",
       "flag": "🇦🇹",
       "region": "Europe",
-      "count": 5,
+      "count": 10,
       "file": "Countries/Austria.txt"
     },
     {
-      "code": "EE",
-      "name": "Estonia",
-      "flag": "🇪🇪",
-      "region": "Europe",
-      "count": 5,
-      "file": "Countries/Estonia.txt"
-    },
-    {
-      "code": "IE",
-      "name": "Ireland",
-      "flag": "🇮🇪",
-      "region": "Europe",
-      "count": 5,
-      "file": "Countries/Ireland.txt"
-    },
-    {
-      "code": "IN",
-      "name": "India",
-      "flag": "🇮🇳",
+      "code": "HK",
+      "name": "Hong Kong",
+      "flag": "🇭🇰",
       "region": "Asia",
-      "count": 5,
-      "file": "Countries/India.txt"
-    },
-    {
-      "code": "KR",
-      "name": "South Korea",
-      "flag": "🇰🇷",
-      "region": "Asia",
-      "count": 5,
-      "file": "Countries/South_Korea.txt"
+      "count": 10,
+      "file": "Countries/Hong_Kong.txt"
     },
     {
       "code": "PL",
       "name": "Poland",
       "flag": "🇵🇱",
       "region": "Europe",
-      "count": 5,
+      "count": 10,
       "file": "Countries/Poland.txt"
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "flag": "🇮🇳",
+      "region": "Asia",
+      "count": 9,
+      "file": "Countries/India.txt"
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "flag": "🇹🇷",
+      "region": "Asia",
+      "count": 8,
+      "file": "Countries/Turkey.txt"
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "flag": "🇫🇮",
+      "region": "Europe",
+      "count": 7,
+      "file": "Countries/Finland.txt"
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "flag": "🇮🇪",
+      "region": "Europe",
+      "count": 7,
+      "file": "Countries/Ireland.txt"
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "flag": "🇺🇦",
+      "region": "Europe",
+      "count": 6,
+      "file": "Countries/Ukraine.txt"
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "region": "Europe",
+      "count": 5,
+      "file": "Countries/Norway.txt"
+    },
+    {
+      "code": "TM",
+      "name": "Turkmenistan",
+      "flag": "🇹🇲",
+      "region": "Asia",
+      "count": 5,
+      "file": "Countries/Turkmenistan.txt"
     },
     {
       "code": "AR",
@@ -347,44 +364,28 @@
       "file": "Countries/Argentina.txt"
     },
     {
-      "code": "CZ",
-      "name": "Czechia",
-      "flag": "🇨🇿",
-      "region": "Europe",
-      "count": 4,
-      "file": "Countries/Czechia.txt"
-    },
-    {
-      "code": "DK",
-      "name": "Denmark",
-      "flag": "🇩🇰",
-      "region": "Europe",
-      "count": 4,
-      "file": "Countries/Denmark.txt"
-    },
-    {
-      "code": "LV",
-      "name": "Latvia",
-      "flag": "🇱🇻",
-      "region": "Europe",
-      "count": 4,
-      "file": "Countries/Latvia.txt"
-    },
-    {
-      "code": "MX",
-      "name": "Mexico",
-      "flag": "🇲🇽",
-      "region": "North America",
-      "count": 4,
-      "file": "Countries/Mexico.txt"
-    },
-    {
-      "code": "TM",
-      "name": "Turkmenistan",
-      "flag": "🇹🇲",
+      "code": "KR",
+      "name": "South Korea",
+      "flag": "🇰🇷",
       "region": "Asia",
       "count": 4,
-      "file": "Countries/Turkmenistan.txt"
+      "file": "Countries/South_Korea.txt"
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "region": "Europe",
+      "count": 4,
+      "file": "Countries/Portugal.txt"
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "flag": "🇸🇰",
+      "region": "Europe",
+      "count": 4,
+      "file": "Countries/Slovakia.txt"
     },
     {
       "code": "AU",
@@ -395,52 +396,44 @@
       "file": "Countries/Australia.txt"
     },
     {
-      "code": "BG",
-      "name": "Bulgaria",
-      "flag": "🇧🇬",
+      "code": "EE",
+      "name": "Estonia",
+      "flag": "🇪🇪",
       "region": "Europe",
       "count": 3,
-      "file": "Countries/Bulgaria.txt"
+      "file": "Countries/Estonia.txt"
     },
     {
-      "code": "HR",
-      "name": "Croatia",
-      "flag": "🇭🇷",
-      "region": "Europe",
-      "count": 3,
-      "file": "Countries/Croatia.txt"
-    },
-    {
-      "code": "HU",
-      "name": "Hungary",
-      "flag": "🇭🇺",
-      "region": "Europe",
-      "count": 3,
-      "file": "Countries/Hungary.txt"
-    },
-    {
-      "code": "ID",
-      "name": "Indonesia",
-      "flag": "🇮🇩",
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "flag": "🇰🇿",
       "region": "Asia",
       "count": 3,
-      "file": "Countries/Indonesia.txt"
+      "file": "Countries/Kazakhstan.txt"
     },
     {
-      "code": "IS",
-      "name": "Iceland",
-      "flag": "🇮🇸",
+      "code": "LU",
+      "name": "Luxembourg",
+      "flag": "🇱🇺",
       "region": "Europe",
       "count": 3,
-      "file": "Countries/Iceland.txt"
+      "file": "Countries/Luxembourg.txt"
     },
     {
-      "code": "NO",
-      "name": "Norway",
-      "flag": "🇳🇴",
+      "code": "LV",
+      "name": "Latvia",
+      "flag": "🇱🇻",
       "region": "Europe",
       "count": 3,
-      "file": "Countries/Norway.txt"
+      "file": "Countries/Latvia.txt"
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "flag": "🇳🇿",
+      "region": "Oceania",
+      "count": 3,
+      "file": "Countries/New_Zealand.txt"
     },
     {
       "code": "TJ",
@@ -451,20 +444,52 @@
       "file": "Countries/Tajikistan.txt"
     },
     {
-      "code": "UA",
-      "name": "Ukraine",
-      "flag": "🇺🇦",
+      "code": "BG",
+      "name": "Bulgaria",
+      "flag": "🇧🇬",
       "region": "Europe",
-      "count": 3,
-      "file": "Countries/Ukraine.txt"
+      "count": 2,
+      "file": "Countries/Bulgaria.txt"
     },
     {
-      "code": "VN",
-      "name": "Vietnam",
-      "flag": "🇻🇳",
-      "region": "Asia",
-      "count": 3,
-      "file": "Countries/Vietnam.txt"
+      "code": "BR",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "region": "South America",
+      "count": 2,
+      "file": "Countries/Brazil.txt"
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "flag": "🇩🇰",
+      "region": "Europe",
+      "count": 2,
+      "file": "Countries/Denmark.txt"
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "flag": "🇪🇬",
+      "region": "Africa",
+      "count": 2,
+      "file": "Countries/Egypt.txt"
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "flag": "🇭🇷",
+      "region": "Europe",
+      "count": 2,
+      "file": "Countries/Croatia.txt"
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "flag": "🇭🇺",
+      "region": "Europe",
+      "count": 2,
+      "file": "Countries/Hungary.txt"
     },
     {
       "code": "IR",
@@ -475,12 +500,12 @@
       "file": "Countries/Iran.txt"
     },
     {
-      "code": "LU",
-      "name": "Luxembourg",
-      "flag": "🇱🇺",
+      "code": "IS",
+      "name": "Iceland",
+      "flag": "🇮🇸",
       "region": "Europe",
       "count": 2,
-      "file": "Countries/Luxembourg.txt"
+      "file": "Countries/Iceland.txt"
     },
     {
       "code": "NP",
@@ -491,84 +516,28 @@
       "file": "Countries/Nepal.txt"
     },
     {
-      "code": "NZ",
-      "name": "New Zealand",
-      "flag": "🇳🇿",
-      "region": "Oceania",
+      "code": "RU",
+      "name": "Russia",
+      "flag": "🇷🇺",
+      "region": "Europe",
       "count": 2,
-      "file": "Countries/New_Zealand.txt"
+      "file": "Countries/Russia.txt"
     },
     {
-      "code": "PH",
-      "name": "Philippines",
-      "flag": "🇵🇭",
+      "code": "TW",
+      "name": "Taiwan",
+      "flag": "🇹🇼",
       "region": "Asia",
       "count": 2,
-      "file": "Countries/Philippines.txt"
+      "file": "Countries/Taiwan.txt"
     },
     {
-      "code": "RS",
-      "name": "Serbia",
-      "flag": "🇷🇸",
-      "region": "Europe",
-      "count": 2,
-      "file": "Countries/Serbia.txt"
-    },
-    {
-      "code": "SK",
-      "name": "Slovakia",
-      "flag": "🇸🇰",
-      "region": "Europe",
-      "count": 2,
-      "file": "Countries/Slovakia.txt"
-    },
-    {
-      "code": "ZA",
-      "name": "South Africa",
-      "flag": "🇿🇦",
-      "region": "Africa",
-      "count": 2,
-      "file": "Countries/South_Africa.txt"
-    },
-    {
-      "code": "AL",
-      "name": "Albania",
-      "flag": "🇦🇱",
+      "code": "CZ",
+      "name": "Czechia",
+      "flag": "🇨🇿",
       "region": "Europe",
       "count": 1,
-      "file": "Countries/Albania.txt"
-    },
-    {
-      "code": "BA",
-      "name": "Bosnia and Herzegovina",
-      "flag": "🇧🇦",
-      "region": "Europe",
-      "count": 1,
-      "file": "Countries/Bosnia_and_Herzegovina.txt"
-    },
-    {
-      "code": "BR",
-      "name": "Brazil",
-      "flag": "🇧🇷",
-      "region": "South America",
-      "count": 1,
-      "file": "Countries/Brazil.txt"
-    },
-    {
-      "code": "BY",
-      "name": "Belarus",
-      "flag": "🇧🇾",
-      "region": "Europe",
-      "count": 1,
-      "file": "Countries/Belarus.txt"
-    },
-    {
-      "code": "EG",
-      "name": "Egypt",
-      "flag": "🇪🇬",
-      "region": "Africa",
-      "count": 1,
-      "file": "Countries/Egypt.txt"
+      "file": "Countries/Czechia.txt"
     },
     {
       "code": "GR",
@@ -579,20 +548,12 @@
       "file": "Countries/Greece.txt"
     },
     {
-      "code": "IL",
-      "name": "Israel",
-      "flag": "🇮🇱",
-      "region": "Asia",
-      "count": 1,
-      "file": "Countries/Israel.txt"
-    },
-    {
-      "code": "LT",
-      "name": "Lithuania",
-      "flag": "🇱🇹",
+      "code": "MD",
+      "name": "Moldova",
+      "flag": "🇲🇩",
       "region": "Europe",
       "count": 1,
-      "file": "Countries/Lithuania.txt"
+      "file": "Countries/Moldova.txt"
     },
     {
       "code": "ME",
@@ -601,6 +562,30 @@
       "region": "Europe",
       "count": 1,
       "file": "Countries/Montenegro.txt"
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar",
+      "flag": "🇲🇲",
+      "region": "Asia",
+      "count": 1,
+      "file": "Countries/Myanmar.txt"
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "region": "North America",
+      "count": 1,
+      "file": "Countries/Mexico.txt"
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "flag": "🇵🇭",
+      "region": "Asia",
+      "count": 1,
+      "file": "Countries/Philippines.txt"
     },
     {
       "code": "PK",
@@ -619,13 +604,29 @@
       "file": "Countries/Romania.txt"
     },
     {
-      "code": "TW",
-      "name": "Taiwan",
-      "flag": "🇹🇼",
+      "code": "RS",
+      "name": "Serbia",
+      "flag": "🇷🇸",
+      "region": "Europe",
+      "count": 1,
+      "file": "Countries/Serbia.txt"
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "flag": "🇻🇳",
       "region": "Asia",
       "count": 1,
-      "file": "Countries/Taiwan.txt"
+      "file": "Countries/Vietnam.txt"
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "flag": "🇿🇦",
+      "region": "Africa",
+      "count": 1,
+      "file": "Countries/South_Africa.txt"
     }
   ],
-  "total_unique": 972
+  "total_unique": 980
 }

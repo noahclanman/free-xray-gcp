@@ -2,7 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Bulgaria (BG) — 3 configs — 2026-12-20 21:58 UTC
+# @xray_ehi_hub — Bulgaria (BG) — 2 configs — 2026-12-21 01:00 UTC
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.22.99.9:19999#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%20b6d14
 vmess://eyJ2IjpudWxsLCJwcyI6IkJHIPCfh6fwn4esIHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDk3NjE0IiwiYWRkIjoiODIuMjIuOTkuNiIsInBvcnQiOjExMzcxLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6InhtZmhscHkuY29tIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImZwIjpudWxsLCJuYW1lIjoiQkcg8J+Hp/Cfh6wgfCBAUmF5ZGlrYWx4IHwgQTRFNjk2In0=
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.22.99.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#BG%20%F0%9F%87%A7%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%20991d5
