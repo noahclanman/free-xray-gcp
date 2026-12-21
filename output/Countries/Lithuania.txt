@@ -2,5 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Lithuania (LT) — 1 configs — 2026-12-21 06:51 UTC
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#LT%20%F0%9F%87%B1%F0%9F%87%B9%20%7C%20@v2ray_xray_configs%20%7C%208cb21
+# @xray_ehi_hub — Lithuania (LT) — 1 configs — 2026-12-21 16:38 UTC
+vmess://eyJhZGQiOiI4Ny44Ni4yMDguMTUiLCJhaWQiOiIwIiwiYWxwbiI6bnVsbCwiZnAiOm51bGwsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJMVCDwn4ex8J+HuSB8IEBSYXlkaWthbHggfCAzRjZEQUQiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOjExMzcxLCJwcyI6IkxUIPCfh7Hwn4e5IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDM1MGI0Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6bnVsbCwidiI6bnVsbH0=
