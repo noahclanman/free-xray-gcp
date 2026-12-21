@@ -2,6 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Estonia (EE) — 2 configs — 2026-12-21 16:38 UTC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.197.18:19999#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20ee525
-vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@652d3et.ee5.h1clayd.shop:443?&security=reality&flow=xtls-rprx-vision&pbk=O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk&sid=4d74686c4207cc92&fp=firefox&sni=652d3et.ee5.h1clayd.shop&type=tcp&headerType=none&host=652d3et.ee5.h1clayd.shop&path=%2F#EE%20%F0%9F%87%AA%F0%9F%87%AA%20%7C%20@v2ray_xray_configs%20%7C%20d3078
+# @xray_ehi_hub — Estonia (EE) — 1 configs — 2026-12-21 23:20 UTC
+vmess://eyJhZGQiOiIxNTguMTczLjE5Ny42IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IkVFIPCfh6rwn4eqIHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDE1NTQ4Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJFRSDwn4eq8J+HqiB8IEBSYXlkaWthbHggfCA0QzYxMkEifQ==

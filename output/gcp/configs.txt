@@ -1,6 +1,0 @@
-#profile-title: GCP verified configs
-#profile-update-interval: 1
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — GCP verified configs — 1 configs — 2026-12-21 16:38 UTC
-trojan://123456@34.142.148.208:443?sni=sg.ctt25.uk&type=tcp#GCP%20SG%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20@v2ray_xray_configs%20%7C%208cba3

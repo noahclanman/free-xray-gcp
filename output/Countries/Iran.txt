@@ -2,5 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Iran (IR) — 1 configs — 2026-12-21 16:38 UTC
+# @xray_ehi_hub — Iran (IR) — 3 configs — 2026-12-21 23:20 UTC
+vless://-----------%42%61%6E%56%32%72%61%79----------@176.117.107.117:51737?mode=auto&security=reality&encryption=none&pbk=rE8SP-UksM1WIu_fegRQLzrtK1iZ75uu6Z7SRH6_G0o&host=xmfhlpy.com&fp=safari&type=xhttp&sni=xmfhlpy.com#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%208089b
+vmess://eyJ2IjoiMiIsInBzIjoiSVIg8J+HrvCfh7cgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgNGEwNzkiLCJhZGQiOiIxODUuODMuMTgxLjEzMyIsInBvcnQiOiI0NjE4MCIsImlkIjoiMzIzNjgwZmUtZTFmMC00NzI0LTlkMjctMmVkYmFiNGYxNzIwIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoiIiwiYWxwbiI6IiJ9
 vless://7c755b59-d9c8-4045-93d3-2f9e0ae7560b@star-tunn4.nuzqav.ir:2012?security=reality&encryption=none&pbk=2ZDcHYGfa4K8_EcUWbAJHAPp7KjMUKjAMkCKSuJaxGE&headerType=none&fp=qq&type=tcp&sni=play.google.com&sid=2d530eb0927d527d#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%200fd8e
