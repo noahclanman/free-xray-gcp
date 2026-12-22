@@ -2,5 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Colombia (CO) — 1 configs — 2026-12-21 23:20 UTC
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@78.105.114.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#CO%20%F0%9F%87%A8%F0%9F%87%B4%20%7C%20@v2ray_xray_configs%20%7C%20e7f78
+# @xray_ehi_hub — Colombia (CO) — 2 configs — 2026-12-22 04:09 UTC
+vmess://eyJ2IjoiMiIsInBzIjoiQ08g8J+HqPCfh7QgfCBAdjJyYXlfeHJheV9jb25maWdzIHwgODgzNzgiLCJhZGQiOiI3OC4xMDUuMTE0LjgiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@78.105.114.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#CO%20%F0%9F%87%A8%F0%9F%87%B4%20%7C%20@v2ray_xray_configs%20%7C%205cfc3
