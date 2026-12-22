@@ -2,6 +2,5 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Iran (IR) — 2 configs — 2026-12-22 04:09 UTC
-vless://-----------BanV2ray----------@176.117.107.117:51737?mode=auto&security=reality&encryption=none&pbk=rE8SP-UksM1WIu_fegRQLzrtK1iZ75uu6Z7SRH6_G0o&host=xmfhlpy.com&fp=chrome&type=xhttp&sni=xmfhlpy.com#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%206a533
-vless://b6f2f614-c456-489d-9560-c58f0e2c07cb@svnport.etsal1.sbs:9090?encryption=none&security=reality&sni=www.jetbrains.com&fp=chrome&pbk=KcG0J5yvtAz1PesJQhEEOYvwXTByLW3eYDUdNbEgC2k&sid=6479e7998e395eb9&type=tcp&headerType=none#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%209b83e
+# @xray_ehi_hub — Iran (IR) — 1 configs — 2026-12-22 12:02 UTC
+vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?encryption=none&security=tls&sni=uk.safebridge.ir&insecure=0&allowInsecure=0&type=ws&path=/#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%7C%20@v2ray_xray_configs%20%7C%2073b7c

@@ -2,8 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — Iceland (IS) — 4 configs — 2026-12-22 04:09 UTC
+# @xray_ehi_hub — Iceland (IS) — 3 configs — 2026-12-22 12:02 UTC
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.199.9:19999#IS%20%F0%9F%87%AE%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20aa332
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.199.18:19999#IS%20%F0%9F%87%AE%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%202d0aa
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.199.9:19999#IS%20%F0%9F%87%AE%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2050d29
-vmess://eyJhZGQiOiIxNTguMTczLjE5OS42IiwiYWlkIjoiMCIsImFscG4iOiJoMixodHRwLzEuMSIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjExMzcxLCJwcyI6IklTIPCfh67wn4e4IHwgQHYycmF5X3hyYXlfY29uZmlncyB8IDUyN2Y2Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJJUyDwn4eu8J+HuCB8IEBSYXlkaWthbHggfCAwMUMzQzEifQ==
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.133.192.254:19999#IS%20%F0%9F%87%AE%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%2011740

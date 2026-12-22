@@ -2,10 +2,9 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://github.com/noahclanman/free-xray-gcp
-# @xray_ehi_hub — TROJAN — 6 configs — 2026-12-22 04:09 UTC
+# @xray_ehi_hub — TROJAN — 5 configs — 2026-12-22 12:02 UTC
 trojan://UX82473651@logical-kodiak.otter826.click:443?security=tls&path=/#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20@v2ray_xray_configs%20%7C%2080e63
-trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#HK%20%F0%9F%87%AD%F0%9F%87%B0%20%7C%20@v2ray_xray_configs%20%7C%202c8cd
-trojan://xhl549341@104.18.43.174:443?security=tls&alpn=h3&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=tro.baiyi.cloudns.org#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%202d623
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%206363f
-trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%200979b
-trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20dce36
+trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20cff70
+trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#AU%20%F0%9F%87%A6%F0%9F%87%BA%20%7C%20@v2ray_xray_configs%20%7C%20b27f2
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hk.catxstar.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%20b698f
+trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443/?type=ws&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&allowInsecure=1#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20@v2ray_xray_configs%20%7C%209e7bb
